@@ -6,7 +6,7 @@ product: WooCommerce Connector Help
 version: 1.0
 audience: external
 localization differences: No
-date: 6/1/2025
+date: 12/06/2026
 ---
 
 <!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD033 MD060 -->
@@ -15,6 +15,8 @@ date: 6/1/2025
 # Push customer data to the webstore
 
 You can configure the WooCommerce Connector to control how customer data is pushed from Business Central to your webstore during a customer synchronization.
+
+WooCommerce generates any missing username and password for a customer when the WooCommerce Connector creates the customer in your webstore. Learn more in [Webstore customer credentials](webstore-customer-credentials.md) and [Require customer credentials](require-customer-credentials.md).
 
 ## To configure how customer data is pushed from Business Central to your webstore during a customer synchronization
 
@@ -26,7 +28,7 @@ You can configure the WooCommerce Connector to control how customer data is push
 
    The <b>WooCommerce Connector Setup</b> page opens.
 
-1. On the <b>Synchronization</b> FastTab, under <b>Push Data To Webstore</b>, in <b>Customers</b>, specify one of the following options:
+1. On the <b>Synchronization</b> FastTab, under <b>Push Data to Webstore</b>, in <b>Customers</b>, specify one of the following options:
      - <i>Mapped Only</i> : Synchronize mapped customer records from Business Central to your webstore.
      - <i>None</i> : Do not synchronize customer records from Business Central to your webstore.
 

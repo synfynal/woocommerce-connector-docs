@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <!--[if IE]><![endif]-->
 <html>
 
@@ -8,14 +8,14 @@
       <title>Configure an item and item variant images | WooCommerce Connector Help </title>
       <meta name="viewport" content="width=device-width">
       <meta name="title" content="Configure an item and item variant images | WooCommerce Connector Help ">
-      <meta name="description" content="Learn how to configure item and item variant images.">
+      <meta name="description" content="Learn how to configure item and item variant images, add item gallery images, and pull images from your webstore.">
       <meta name="generator" content="docfx ">
       <link rel="shortcut icon" href="../articles/media/favicon.ico">
       <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
       <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
       <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
       <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
       <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/night-owl.min.css">
@@ -85,7 +85,7 @@
                   <div class="sr-items">
                     <p><i class="bi bi-hourglass-split index-loading"></i></p>
                   </div>
-                  <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+                  <ul id="pagination" data-first=First data-prev=Previous data-next=Next data-last=Last></ul>
                 </div>
  
 
@@ -105,7 +105,7 @@
 <!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD033 MD060 -->
 <!--// cspell:ignore  markdownlint allowfullscreen keyframes webstore autoplay woocommerce -->
 
-<p>The WooCommerce Connector provides the capability to configure item and item variant images. After you have configured item and item variant images, you can use the image synchronization feature to upload the images from Business Central to WooCommerce product galleries.</p>
+<p>The WooCommerce Connector provides the capability to configure item and item variant images. After you have configured item and item variant images, you can use the image synchronization feature to synchronize the images between Business Central and your WooCommerce products. For items, you can also add gallery images that appear in the WooCommerce product gallery.</p>
 <h2 id="to-configure-an-item-image">To configure an item image</h2>
 <ol>
 <li><p>Select <b>Search</b> (<kbd>Alt</kbd>+<kbd>Q</kbd>) <img src="media/ui-search/search_small.png" alt="Tell me what you want to do">, enter <i>woocommerce connector setup</i>, and then select the related link.</p>
@@ -114,13 +114,14 @@
 <li><p>If multiple setups exist, select the setup that you want to configure, and then on the action bar, select <b>Manage</b> &gt; <b>View</b>.</p>
 <p>The <b>WooCommerce Connector Setup</b> page opens.</p>
 </li>
-<li><p>On the action bar, choose <b>Data</b> &gt; <b>Webstore Item Mapping</b>.</p>
+<li><p>On the action bar, select <b>Data</b> &gt; <b>Webstore Item Mapping</b>.</p>
 <p>The <b>Webstore Item Mapping</b> page opens.</p>
 </li>
-<li><p>Select the item for which you want to configure an image, and then on the action bar, choose <b>Manage</b> &gt; <b>Edit</b>.</p>
+<li><p>Select the item for which you want to configure an image, and then on the action bar, select <b>Item</b> &gt; <b>Item</b>.</p>
 <p>The <b>Item Card</b> page opens.</p>
 </li>
-<li><p>In the <b>Details</b> FactBox pane, select <b>Picture</b> &gt; <b>Import</b>.</p>
+<li><p>In the <b>Details</b> FactBox pane, select the arrow next to <b>Picture</b>, and then select <b>Import</b>.</p>
+<p>If the item already has a picture, a message asks you to confirm that you want to replace the picture. To replace the picture, select <b>Yes</b>.</p>
 <p>The <b>Select a picture to upload</b> dialog box opens.</p>
 </li>
 <li><p>To upload an image, drag a file into the dialog box or select the link to browse to the file.</p>
@@ -135,21 +136,154 @@
 <li><p>If multiple setups exist, select the setup that you want to configure, and then on the action bar, select <b>Manage</b> &gt; <b>View</b>.</p>
 <p>The <b>WooCommerce Connector Setup</b> page opens.</p>
 </li>
-<li><p>On the action bar, choose <b>Data</b> &gt; <b>Webstore Item Mapping</b>.</p>
+<li><p>On the action bar, select <b>Data</b> &gt; <b>Webstore Item Mapping</b>.</p>
 <p>The <b>Webstore Item Mapping</b> page opens.</p>
 </li>
-<li><p>Select the item for which you want to configure an image, and then on the action bar, choose <b>Item</b> &gt; <b>Variants</b>.</p>
+<li><p>Select the item for which you want to configure an image, and then on the action bar, select <b>Item</b> &gt; <b>Variants</b>.</p>
 <p>The <b>Webstore Item Variant Mapping</b> page opens.</p>
 </li>
-<li><p>Select the item variant for which you want to configure an image, and then in the <b>Details</b> FactBox pane, select <b>Picture</b> &gt; <b>Import</b>.</p>
+<li><p>Select the item variant for which you want to configure an image, and then in the <b>Picture</b> FactBox, select the arrow next to <b>Picture</b>, and then select <b>Import</b>.</p>
 <p>The <b>Select a picture to upload</b> dialog box opens.</p>
 </li>
 <li><p>To upload an image, drag a file into the dialog box or select the link to browse to the file.</p>
 <p>The image is uploaded.</p>
 </li>
 </ol>
+<h2 id="item-gallery-images">Item gallery images</h2>
+<p>In addition to the item picture, you can add gallery images to an item. The gallery images appear in the WooCommerce product gallery, after the product image. To synchronize the gallery images, in <b>Push Image to Webstore</b> and <b>Pull Image from Webstore</b>, select <i>Product Image and Gallery</i>.</p>
+<p>Item variants do not have gallery images. Each item variant has a single picture.</p>
+<p>The <b>Gallery</b> and <b>Pull Images from Webstore</b> actions are visible only after you turn on the image synchronization feature. Learn more in <a href="enable-image-synchronization-feature.html">Enable the image synchronization feature</a>.</p>
+<h3 id="add-item-gallery-images">Add item gallery images</h3>
+<p>You manage the gallery images of an item on the <b>Item Gallery Images</b> page. Each line on the page is one gallery image. You enter a description for the line, and then you upload the picture in the <b>Image Preview</b> FactBox.</p>
+<p>The WooCommerce Connector assigns the line number automatically. The WooCommerce Connector sends the description to WooCommerce as the alt text of the image. If <b>Description</b> is blank, the WooCommerce Connector uses the description of the item and the position of the image.</p>
+<p>The gallery follows the order of the lines on the page, after the item picture. You cannot change the line numbers, and the page has no action to reorder lines, so the lines keep the order in which you add them. Add the images in the order in which you want the images to appear in the gallery.</p>
+<p>The item must have a picture before you can add gallery images. If the item does not have a picture, the line is not saved, and you receive the following message:</p>
+<p><i>You must add the main item picture before adding gallery images for item 1001.</i></p>
+<h4 id="to-add-item-gallery-images">To add item gallery images</h4>
+<ol>
+<li><p>Select <b>Search</b> (<kbd>Alt</kbd>+<kbd>Q</kbd>) <img src="media/ui-search/search_small.png" alt="Tell me what you want to do">, enter <i>woocommerce connector setup</i>, and then select the related link.</p>
+<p>The <b>WooCommerce Connector Setup</b> page opens.</p>
+</li>
+<li><p>If multiple setups exist, select the setup that you want to configure, and then on the action bar, select <b>Manage</b> &gt; <b>View</b>.</p>
+<p>The <b>WooCommerce Connector Setup</b> page opens.</p>
+</li>
+<li><p>On the action bar, select <b>Data</b> &gt; <b>Webstore Item Mapping</b>.</p>
+<p>The <b>Webstore Item Mapping</b> page opens.</p>
+</li>
+<li><p>Select the item to which you want to add gallery images, and then in the <b>Picture</b> FactBox, select the arrow next to <b>Picture</b>, and then select <b>Gallery</b>.</p>
+<p>The <b>Item Gallery Images</b> page opens.</p>
+</li>
+<li><p>For each gallery image that you want to add, perform the following steps:</p>
+<ol type="a">
+ <li><p>In the empty row, in <b>Description</b>, enter a description of the image.</p>
+   <p>The line is added to the page.</p></li>
+ <li><p>In the <b>Image Preview</b> FactBox, select the arrow next to <b>Image Preview</b>, and then select <b>Import</b>.</p>
+   <p>The <b>Upload: Image Files</b> dialog box opens.</p></li>
+ <li><p>To upload an image, drag a file into the dialog box or select the link to browse to the file. The dialog box accepts files that have the <i>.bmp</i>, <i>.gif</i>, <i>.jpg</i>, <i>.jpeg</i>, <i>.png</i>, or <i>.tiff</i> extension.</p>
+   <p>The picture is uploaded, and the <b>Picture</b> column shows <i>Imported</i>.</p></li>
+</ol>
+</li>
+</ol>
+<h3 id="gallery-image-states">Gallery image states</h3>
+<p>The <b>Picture</b> column on the <b>Item Gallery Images</b> page shows one of the following values for each gallery image:</p>
+<table>
+<thead>
+<tr>
+<th>Value</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><i>Imported</i></td>
+<td>The picture is stored in Business Central.</td>
+</tr>
+<tr>
+<td><i>In webstore only</i></td>
+<td>The WooCommerce Connector knows the image by the WooCommerce ID of the image, but does not copy the picture to Business Central.</td>
+</tr>
+<tr>
+<td><i>No picture</i></td>
+<td>The line does not have a picture.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="export-a-gallery-image">Export a gallery image</h3>
+<p>You can export the picture of a gallery image to a file. The <b>Export</b> action is in the <b>Image Preview</b> FactBox on the <b>Item Gallery Images</b> page. The gallery line must have a picture, which means that the <b>Picture</b> column shows <i>Imported</i>.</p>
+<h4 id="to-export-a-gallery-image">To export a gallery image</h4>
+<ol>
+<li><p>Select <b>Search</b> (<kbd>Alt</kbd>+<kbd>Q</kbd>) <img src="media/ui-search/search_small.png" alt="Tell me what you want to do">, enter <i>woocommerce connector setup</i>, and then select the related link.</p>
+<p>The <b>WooCommerce Connector Setup</b> page opens.</p>
+</li>
+<li><p>If multiple setups exist, select the setup that you want to configure, and then on the action bar, select <b>Manage</b> &gt; <b>View</b>.</p>
+<p>The <b>WooCommerce Connector Setup</b> page opens.</p>
+</li>
+<li><p>On the action bar, select <b>Data</b> &gt; <b>Webstore Item Mapping</b>.</p>
+<p>The <b>Webstore Item Mapping</b> page opens.</p>
+</li>
+<li><p>Select the item that has the gallery image, and then in the <b>Picture</b> FactBox, select the arrow next to <b>Picture</b>, and then select <b>Gallery</b>.</p>
+<p>The <b>Item Gallery Images</b> page opens.</p>
+</li>
+<li><p>Select the line that has the picture that you want to export, and then in the <b>Image Preview</b> FactBox, select the arrow next to <b>Image Preview</b>, and then select <b>Export</b>.</p>
+<p>The picture is exported to your browser downloads folder.</p>
+</li>
+</ol>
+<h3 id="pull-images-from-your-webstore">Pull images from your webstore</h3>
+<p>You can pull the images of an item from your webstore at any time. The WooCommerce Connector replaces the images of the item in Business Central with the images of the corresponding WooCommerce product, according to the option that is selected in <b>Pull Image from Webstore</b>:</p>
+<ul>
+<li><i>Product Image and Gallery</i>: The WooCommerce Connector replaces the item picture and the gallery images with the images from your webstore.</li>
+<li><i>Product Image</i>: The WooCommerce Connector replaces only the item picture.</li>
+<li><i>None</i>: The WooCommerce Connector records the image IDs, but does not import any pictures.</li>
+</ul>
+<p>The item must have a <b>Webstore ID</b> before you can pull images. Learn more in <a href="map-items.html">Map items</a>. If the item does not have a <b>Webstore ID</b>, you receive the following message:<br><i>Item 1896-S is not mapped to a webstore product. Set the Webstore ID before pulling images.</i></p>
+<div class="TIP">
+<h5>Tip</h5>
+<p><b>Tip</b>:<br>Run <b>Pull Images from Webstore</b> before you push the images of an item for the first time, so that the gallery that already exists in your webstore is kept.</p>
+</div>
+<h4 id="to-pull-images-from-your-webstore">To pull images from your webstore</h4>
+<ol>
+<li><p>Select <b>Search</b> (<kbd>Alt</kbd>+<kbd>Q</kbd>) <img src="media/ui-search/search_small.png" alt="Tell me what you want to do">, enter <i>woocommerce connector setup</i>, and then select the related link.</p>
+<p>The <b>WooCommerce Connector Setup</b> page opens.</p>
+</li>
+<li><p>If multiple setups exist, select the setup that you want to configure, and then on the action bar, select <b>Manage</b> &gt; <b>View</b>.</p>
+<p>The <b>WooCommerce Connector Setup</b> page opens.</p>
+</li>
+<li><p>On the action bar, select <b>Data</b> &gt; <b>Webstore Item Mapping</b>.</p>
+<p>The <b>Webstore Item Mapping</b> page opens.</p>
+</li>
+<li><p>Select the item for which you want to pull images, and then in the <b>Picture</b> FactBox, select the arrow next to <b>Picture</b>, and then select <b>Pull Images from Webstore</b>.</p>
+<p>A message asks you to confirm that you want to replace the images of the item with the images from your webstore.</p>
+</li>
+<li><p>To replace the images, select <b>Yes</b>.</p>
+<p>The WooCommerce Connector replaces the images of the item.</p>
+</li>
+</ol>
+<h3 id="delete-a-gallery-image">Delete a gallery image</h3>
+<p>When a gallery image is no longer required, you can delete the image from the <b>Item Gallery Images</b> page. When <b>Push Image to Webstore</b> is set to <i>Product Image and Gallery</i>, the WooCommerce Connector removes the image from the WooCommerce gallery during the next item synchronization.</p>
+<p>You can also delete a gallery image in the <b>Image Preview</b> FactBox. Select the arrow next to <b>Image Preview</b>, select <b>Delete</b>, and then select <b>Yes</b>. This action deletes the whole gallery line, not only the picture.</p>
+<h4 id="to-delete-a-gallery-image">To delete a gallery image</h4>
+<ol>
+<li><p>Select <b>Search</b> (<kbd>Alt</kbd>+<kbd>Q</kbd>) <img src="media/ui-search/search_small.png" alt="Tell me what you want to do">, enter <i>woocommerce connector setup</i>, and then select the related link.</p>
+<p>The <b>WooCommerce Connector Setup</b> page opens.</p>
+</li>
+<li><p>If multiple setups exist, select the setup that you want to configure, and then on the action bar, select <b>Manage</b> &gt; <b>View</b>.</p>
+<p>The <b>WooCommerce Connector Setup</b> page opens.</p>
+</li>
+<li><p>On the action bar, select <b>Data</b> &gt; <b>Webstore Item Mapping</b>.</p>
+<p>The <b>Webstore Item Mapping</b> page opens.</p>
+</li>
+<li><p>Select the item that has the gallery image, and then in the <b>Picture</b> FactBox, select the arrow next to <b>Picture</b>, and then select <b>Gallery</b>.</p>
+<p>The <b>Item Gallery Images</b> page opens.</p>
+</li>
+<li><p>Select the line that you want to delete, and then on the action bar, select <b>Delete</b>.</p>
+<p>A message asks you to confirm that you want to delete the line.</p>
+</li>
+<li><p>To delete the line, select <b>Yes</b>.</p>
+<p>The line is deleted.</p>
+</li>
+</ol>
 <h2 id="demo-video">Demo video</h2>
-<iframe width="350" height="197" loading="lazy" src="media/videos/image-synchronization/image-synchronization.html" title="Image synchronization" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" style="border:1px solid; border-color:#0a0a0a;box-shadow:5px 5px 5px -5px #0a0a0a;border-radius:7px;margin-block-start:1em"></iframe>
+<iframe width="350" height="197" loading="lazy" src="media/videos/image-synchronization/image-synchronization.html" title="Image synchronization" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="border:1px solid; border-color:#0a0a0a;box-shadow:5px 5px 5px -5px #0a0a0a;border-radius:7px;margin-block-start:1em"></iframe>
 <h2 id="related-information">Related information</h2>
 <p><a href="item-images.html">Item images</a><br>
 <a href="items.html">Items</a><br>

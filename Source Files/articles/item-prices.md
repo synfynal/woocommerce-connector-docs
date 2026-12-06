@@ -6,7 +6,7 @@ product: WooCommerce Connector Help
 version: 1.0
 audience: external
 localization differences: No
-date: 3/16/2025
+date: 12/06/2026
 ---
 
 <!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD033 MD060 -->
@@ -18,14 +18,15 @@ The WooCommerce Connector provides the capability to manage the following prices
 
 - Regular price: The standard price that is set for a product or service.
 - Sales price: The price at which a product or service is offered during a specific sales period.
-- Customer specific pricing: Synchronize item prices between Business Central and your webstore using the <b>ELEX WooCommerce Role Based Pricing</b> plugin.
+- Customer specific pricing: Synchronize item prices between Business Central and your webstore by using the <b>ELEX WooCommerce Role Based Pricing</b> plugin. Learn more in [Customer specific pricing](customer-specific-pricing.md).
+- B2B price list sync: Synchronize Business Central sales price lists and customer groups with your webstore by using the Business Central Connector plugin. Learn more in [B2B price list sync](b2b-price-list-sync.md).
 
 > [!NOTE]
-> <b>Note</b>:<br>During synchronization, prices are only updated from Business Central to your webstore.
+> <b>Note</b>:<br>During synchronization, regular prices and sales prices are only updated from Business Central to your webstore. B2B price list sync can also pull price lists from your webstore. Learn more in [B2B price list sync](b2b-price-list-sync.md).
 
 ## Regular price
 
-In Business Central, the regular price can be set at the item card level or at the <a href="item-prices.md#customer-price-group">customer price group</a> level. The WooCommerce Connector provides the capability to choose which of these levels are synchronized with your webstore.
+In Business Central, the regular price can be set at the item card level or at the <a href="item-prices.md#customer-price-group">customer price group</a> level. The WooCommerce Connector provides the capability to select which of these levels are synchronized with your webstore.
 
 ### Customer price group
 
@@ -59,13 +60,13 @@ When you perform item mapping, the WooCommerce Connector displays a <b>Webstore 
 
 When you select the <i>Create New</i> link and <i>Customer Price Group</i> is specified for <b>Regular Price</b> on the <b>WooCommerce Connector Setup</b> page, the WooCommerce Connector opens the <b>Sales Prices</b> page. The WooCommerce Connector sets the value of <b>Sales Code Filter</b> to be the same as the value that is specified in <b>Customer Price Group</b> on the <b>WooCommerce Connector Setup</b> page.
 
-## Customer specific pricing
+## Customer-specific pricing modules
 
-The WooCommerce Connector synchronizes item prices between Business Central and your webstore using the <b>ELEX WooCommerce Role Based Pricing</b> plugin. To learn more, go to, [Customer specific pricing](customer-specific-pricing.md).
+Customer specific pricing and B2B price list sync are two separate paid modules for customer-specific prices. Select the module that fits your webstore. You can turn on both modules for the same webstore. However, this configuration is not advised because both modules serve a similar purpose.
 
 > [!NOTE]
-> <b>Note</b>:<br>The customer specific pricing feature is only available as a separately purchased module. To learn more, go to [Additional paid features](additional-paid-features.md).
- 
+> <b>Note</b>:<br>The customer specific pricing feature and the B2B price list sync feature are only available as separately purchased modules. Learn more in [Additional paid features](additional-paid-features.md).
+
 ## Related information
 
 [Synchronize item prices](synchronize-item-prices.md)  

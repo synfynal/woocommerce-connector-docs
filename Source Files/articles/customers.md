@@ -6,7 +6,7 @@ product: WooCommerce Connector Help
 version: 1.0
 audience: external
 localization differences: No
-date: 7/5/2026
+date: 12/06/2026
 ---
 
 <!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD033 MD060 -->
@@ -33,7 +33,10 @@ To learn more about customer configuration in the WooCommerce Connector, select 
 | Learn about configuring the default guest customer number. | [Default guest customer no.](default-guest-customer.md) |
 | Learn how to configure the push of customer data from Business Central to your webstore. | [Push customer data to the webstore](push-webstore-customers.md) |
 | Learn how to configure the pull of customer data from your webstore to Business Central. | [Pull customer data from the webstore](pull-webstore-customers.md) |
+| Learn how to specify the role of the customers that the WooCommerce Connector retrieves from your webstore. | [Customer role filter](customer-role-filter.md) |
 | Learn about customer mapping. | [Customer mapping](customer-mapping.md) |
+| Learn how WooCommerce generates a missing username and password for webstore customers. | [Webstore customer credentials](webstore-customer-credentials.md) |
+| Learn how to require a username and a password for webstore customers. | [Require customer credentials](require-customer-credentials.md) |
 | Learn how to prevent the automatic creation of customers during order synchronization. | [Prevent auto-creation of customers](prevent-auto-creation-of-customers-during-order-synchronization.md) |
 | Learn about customer template and default customer selection for taxed orders. | [Customer template and default customer selection for taxed orders](customer-template-default-customer-selection-for-taxed-orders.md) |
 

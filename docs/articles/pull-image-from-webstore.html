@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <!--[if IE]><![endif]-->
 <html>
 
@@ -8,14 +8,14 @@
       <title>Pull image from webstore | WooCommerce Connector Help </title>
       <meta name="viewport" content="width=device-width">
       <meta name="title" content="Pull image from webstore | WooCommerce Connector Help ">
-      <meta name="description" content="Learn how to configure the pull of item and item variant image from your webstore to Business Central.">
+      <meta name="description" content="Learn how to configure the pull of item and item variant images, including item gallery images, from your webstore to Business Central.">
       <meta name="generator" content="docfx ">
       <link rel="shortcut icon" href="../articles/media/favicon.ico">
       <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
       <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
       <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
       <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
       <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/night-owl.min.css">
@@ -85,7 +85,7 @@
                   <div class="sr-items">
                     <p><i class="bi bi-hourglass-split index-loading"></i></p>
                   </div>
-                  <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+                  <ul id="pagination" data-first=First data-prev=Previous data-next=Next data-last=Last></ul>
                 </div>
  
 
@@ -103,9 +103,9 @@
                     <article class="content wrap" id="_content" data-uid="">
 <h1 id="pull-image-from-webstore">Pull image from webstore</h1>
 <!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD033 MD060 -->
-<!--// cspell:ignore  markdownlint allowfullscreen keyframes webstore autoplay woocommerce -->
+<!--// cspell:ignore  markdownlint allowfullscreen keyframes webstore autoplay woocommerce webstores -->
 
-<p>You can configure the WooCommerce Connector to control how item and item variant image data is pulled from your webstore to Business Central during item synchronization.</p>
+<p>You can configure the WooCommerce Connector to control how item and item variant image data is pulled from your webstore to Business Central during item synchronization. Depending on the option that you select, the WooCommerce Connector pulls only the product image, or the product image and the gallery images of the product.</p>
 <h2 id="to-configure-how-item-and-item-variant-image-data-is-pulled-from-your-webstore-to-business-central-during-item-synchronization">To configure how item and item variant image data is pulled from your webstore to Business Central during item synchronization</h2>
 <ol>
 <li><p>Select <b>Search</b> (<kbd>Alt</kbd>+<kbd>Q</kbd>) <img src="media/ui-search/search_small.png" alt="Tell me what you want to do">, enter <i>woocommerce connector setup</i>, and then select the related link.</p>
@@ -116,19 +116,36 @@
 </li>
 <li><p>On the <b>Advanced Features</b> FastTab, under <b>Image Synchronization</b>, in <b>Pull Image from Webstore</b>, specify one of the following options:</p>
 <ul>
-<li><i>Main Image</i> : Synchronize item and item variant image data from your webstore to Business Central.</li>
-<li><i>None</i> : Do not synchronize item and item variant data from your webstore to Business Central.</li>
+<li><i>None</i>: The WooCommerce Connector does not import item and item variant pictures from your webstore to Business Central.</li>
+<li><i>Product Image</i>: The WooCommerce Connector imports the product image from your webstore as the item picture and as the item variant pictures.</li>
+<li><i>Product Image and Gallery</i>: The WooCommerce Connector imports the product image as the item picture, and then imports the gallery images of the product to the item. Item variants pull a single picture.</li>
 </ul>
+<p>The option applies to the webstore that you are configuring. If you have multiple webstores, you specify the option for each webstore separately.</p>
 <div class="TIP">
 <h5>Tip</h5>
 <p><b>Tip</b>:<br>To edit the <b>Pull Image from Webstore</b> field, on the <b>Synchronization</b> FastTab, under <b>Pull Data from Webstore</b>, <b>Items</b> must not be equal to <i>None</i>.</p>
 </div>
 </li>
 </ol>
+<h2 id="when-gallery-images-are-pulled">When gallery images are pulled</h2>
+<p>When <i>Product Image and Gallery</i> is selected, the WooCommerce Connector imports the product image and the gallery images in the following situations:</p>
+<ul>
+<li>During item synchronization.</li>
+<li>When you map an item to a webstore product, which is when the <b>Webstore ID</b> of the item is set.</li>
+<li>When you select <b>Pull Images from Webstore</b> for an item.</li>
+</ul>
+<h2 id="pull-behavior-for-gallery-images">Pull behavior for gallery images</h2>
+<p>When <i>Product Image and Gallery</i> is selected, the WooCommerce Connector applies the following rules:</p>
+<ul>
+<li>During a scheduled synchronization, the WooCommerce Connector imports a gallery picture only where the picture is missing in Business Central. A gallery picture that already exists in Business Central is never replaced.</li>
+<li>The item picture is updated when the product image in your webstore changes.</li>
+<li>When you delete an image in WooCommerce, the WooCommerce Connector removes the image from Business Central.</li>
+<li>To replace the item picture and the gallery images in Business Central with the images from your webstore, select <b>Pull Images from Webstore</b> for the item.</li>
+</ul>
 <h2 id="demo-video">Demo video</h2>
-<iframe width="350" height="197" loading="lazy" src="media/videos/image-synchronization/image-synchronization.html" title="Image synchronization" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" style="border:1px solid; border-color:#0a0a0a;box-shadow:5px 5px 5px -5px #0a0a0a;border-radius:7px;margin-block-start:1em"></iframe>
+<iframe width="350" height="197" loading="lazy" src="media/videos/image-synchronization/image-synchronization.html" title="Image synchronization" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="border:1px solid; border-color:#0a0a0a;box-shadow:5px 5px 5px -5px #0a0a0a;border-radius:7px;margin-block-start:1em"></iframe>
 <h2 id="related-information">Related information</h2>
-<p><a href="item-images.html">Item images</a>
+<p><a href="item-images.html">Item images</a><br>
 <a href="items.html">Items</a></p>
 <h2 id="feedback">Feedback</h2>
 <p>To send feedback about this page, select the following link:</p>

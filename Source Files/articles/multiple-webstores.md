@@ -6,7 +6,7 @@ product: WooCommerce Connector Help
 version: 1.0
 audience: external
 localization differences: No
-date: 3/30/2025
+date: 12/06/2026
 ---
 
 <!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD033 MD060 -->
@@ -28,6 +28,7 @@ To learn more about administering multiple webstores in the WooCommerce Connecto
 | Learn how to view the list of webstores that are configured in the WooCommerce Connector. | [View the list of webstores that are configured in the WooCommerce Connector](view-webstores.md) |
 | Learn how to view a mapping page for a webstore. | [View a mapping page for a webstore](view-mapping-page-for-webstore.md) |
 | Learn how to access records for all webstores from a mapping page. | [Access records for all webstores from a mapping page](access-records-from-all-webstores-from-mapping-page.md) |
+| Learn how to set the dimensions of a webstore. | [Webstore dimensions](webstore-dimensions.md) |
 
 ## Feedback
 

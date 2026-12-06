@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <!--[if IE]><![endif]-->
 <html>
 
@@ -12,10 +12,10 @@
       <meta name="generator" content="docfx ">
       <link rel="shortcut icon" href="../articles/media/favicon.ico">
       <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
       <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
       <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
       <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
       <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/night-owl.min.css">
@@ -85,7 +85,7 @@
                   <div class="sr-items">
                     <p><i class="bi bi-hourglass-split index-loading"></i></p>
                   </div>
-                  <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+                  <ul id="pagination" data-first=First data-prev=Previous data-next=Next data-last=Last></ul>
                 </div>
  
 
@@ -109,14 +109,15 @@
 <ul>
 <li>Regular price: The standard price that is set for a product or service.</li>
 <li>Sales price: The price at which a product or service is offered during a specific sales period.</li>
-<li>Customer specific pricing: Synchronize item prices between Business Central and your webstore using the <b>ELEX WooCommerce Role Based Pricing</b> plugin.</li>
+<li>Customer specific pricing: Synchronize item prices between Business Central and your webstore by using the <b>ELEX WooCommerce Role Based Pricing</b> plugin. Learn more in <a href="customer-specific-pricing.html">Customer specific pricing</a>.</li>
+<li>B2B price list sync: Synchronize Business Central sales price lists and customer groups with your webstore by using the Business Central Connector plugin. Learn more in <a href="b2b-price-list-sync.html">B2B price list sync</a>.</li>
 </ul>
 <div class="NOTE">
 <h5>Note</h5>
-<p><b>Note</b>:<br>During synchronization, prices are only updated from Business Central to your webstore.</p>
+<p><b>Note</b>:<br>During synchronization, regular prices and sales prices are only updated from Business Central to your webstore. B2B price list sync can also pull price lists from your webstore. Learn more in <a href="b2b-price-list-sync.html">B2B price list sync</a>.</p>
 </div>
 <h2 id="regular-price">Regular price</h2>
-<p>In Business Central, the regular price can be set at the item card level or at the <a href="item-prices.html#customer-price-group">customer price group</a> level. The WooCommerce Connector provides the capability to choose which of these levels are synchronized with your webstore.</p>
+<p>In Business Central, the regular price can be set at the item card level or at the <a href="item-prices.html#customer-price-group">customer price group</a> level. The WooCommerce Connector provides the capability to select which of these levels are synchronized with your webstore.</p>
 <h3 id="customer-price-group">Customer price group</h3>
 <p>You can configure the WooCommerce Connector to update the item prices in your webstore with the prices from the customer price groups in Business Central.</p>
 <h3 id="to-configure-the-regular-price">To configure the regular price</h3>
@@ -142,11 +143,11 @@
 <h2 id="set-regular-and-sales-prices-during-item-configuration">Set regular and sales prices during item configuration</h2>
 <p>When you perform item mapping, the WooCommerce Connector displays a <b>Webstore Item - Details</b> FactBox. In the FactBox there are <b>Regular Price</b> and <b>Sale Price</b> fields. If there is a value present, the WooCommerce Connector pushes this value to your webstore during an item synchronization. Alternatively, if there is no value, you can select the <i>Create New</i> link, and then specify a price.</p>
 <p>When you select the <i>Create New</i> link and <i>Customer Price Group</i> is specified for <b>Regular Price</b> on the <b>WooCommerce Connector Setup</b> page, the WooCommerce Connector opens the <b>Sales Prices</b> page. The WooCommerce Connector sets the value of <b>Sales Code Filter</b> to be the same as the value that is specified in <b>Customer Price Group</b> on the <b>WooCommerce Connector Setup</b> page.</p>
-<h2 id="customer-specific-pricing">Customer specific pricing</h2>
-<p>The WooCommerce Connector synchronizes item prices between Business Central and your webstore using the <b>ELEX WooCommerce Role Based Pricing</b> plugin. To learn more, go to, <a href="customer-specific-pricing.html">Customer specific pricing</a>.</p>
+<h2 id="customer-specific-pricing-modules">Customer-specific pricing modules</h2>
+<p>Customer specific pricing and B2B price list sync are two separate paid modules for customer-specific prices. Select the module that fits your webstore. You can turn on both modules for the same webstore. However, this configuration is not advised because both modules serve a similar purpose.</p>
 <div class="NOTE">
 <h5>Note</h5>
-<p><b>Note</b>:<br>The customer specific pricing feature is only available as a separately purchased module. To learn more, go to <a href="additional-paid-features.html">Additional paid features</a>.</p>
+<p><b>Note</b>:<br>The customer specific pricing feature and the B2B price list sync feature are only available as separately purchased modules. Learn more in <a href="additional-paid-features.html">Additional paid features</a>.</p>
 </div>
 <h2 id="related-information">Related information</h2>
 <p><a href="synchronize-item-prices.html">Synchronize item prices</a><br>

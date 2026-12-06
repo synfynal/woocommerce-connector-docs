@@ -6,7 +6,7 @@ product: WooCommerce Connector Help
 version: 1.0
 audience: external
 localization differences: No
-date: 2/1/2025
+date: 12/06/2026
 ---
 
 <!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD033 MD060 -->
@@ -14,7 +14,7 @@ date: 2/1/2025
 
 # Pull customer data from the webstore
 
-You can configure the WooCommerce Connector to control how customer data is pulled from your webstore into Business Central during a customer synchronization.
+You can configure the WooCommerce Connector to control how customer data is pulled from your webstore into Business Central during a customer synchronization. To control which customers the WooCommerce Connector retrieves based on their webstore role, learn more in [Customer role filter](customer-role-filter.md).
 
 ## To configure how customer data is pulled from your webstore to Business Central during a customer synchronization
 
