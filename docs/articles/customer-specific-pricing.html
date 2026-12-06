@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <!--[if IE]><![endif]-->
 <html>
 
@@ -12,10 +12,10 @@
       <meta name="generator" content="docfx ">
       <link rel="shortcut icon" href="../articles/media/favicon.ico">
       <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
       <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
       <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
       <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
       <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/night-owl.min.css">
@@ -85,7 +85,7 @@
                   <div class="sr-items">
                     <p><i class="bi bi-hourglass-split index-loading"></i></p>
                   </div>
-                  <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+                  <ul id="pagination" data-first=First data-prev=Previous data-next=Next data-last=Last></ul>
                 </div>
  
 
@@ -102,13 +102,17 @@
 
                     <article class="content wrap" id="_content" data-uid="">
 <h1 id="customer-specific-pricing">Customer specific pricing</h1>
-<!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD033 MD060 -->
+<!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD032 MD033 MD060 -->
 <!--// cspell:ignore  markdownlint allowfullscreen keyframes woocommerce Webstore ELEX autoplay -->
 
 <p>The WooCommerce Connector provides the capability to synchronize item prices between Business Central and your webstore by using the <b>ELEX WooCommerce Role Based Pricing</b> plugin.</p>
 <div class="NOTE">
 <h5>Note</h5>
-<p><b>Note</b>:<br>The customer specific pricing feature is only available as a separately purchased module. To learn more, go to <a href="additional-paid-features.html">Additional paid features</a>.</p>
+<p><b>Note</b>:<br></p>
+<ul>
+<li>The customer specific pricing feature is only available as a separately purchased module. To learn more, go to <a href="additional-paid-features.html">Additional paid features</a>.</li>
+<li>The WooCommerce Connector also provides the B2B Price List Sync module, which synchronizes Business Central sales price lists and customer groups by using the Business Central Connector plugin. Customer specific pricing and B2B Price List Sync are two separate paid options. Learn more in <a href="b2b-price-list-sync.html">B2B price list sync</a>.</li>
+</ul>
 </div>
 <p>The synchronization supports price and discount groups, as well as specific customer eligibility, enabling consistent pricing strategies across platforms.</p>
 <h2 id="key-benefits">Key benefits</h2>
@@ -130,7 +134,7 @@
 <p>A dialog box appears with the following message:</p>
 <p><i>Would you like to temporarily enable this feature in this Sandbox environment for free?</i></p>
 </li>
-<li><p>Choose <b>Yes</b>.</p>
+<li><p>Select <b>Yes</b>.</p>
 <p>The feature is enabled.</p>
 </li>
 </ol>
@@ -151,12 +155,11 @@
 <li><a href="https://learn.microsoft.com/en-us/dynamics365/business-central/sales-how-to-set-up-customer-discount-groups" target="_blank">Set up customer discount groups</a></li>
 </ul>
 <h3 id="install-the-required-plugins">Install the required plugins</h3>
-<p>Install and configure the required plugins in your WooCommerce environment.</p>
-<p>Learn more in:</p>
+<p>Install and configure the following plugins in your WordPress webstore. Customer specific pricing requires both plugins:</p>
 <ul>
-<li><p><a href="https://nl.wordpress.org/plugins/elex-woocommerce-role-based-pricing-plugin-basic/#description" target="_blank">ELEX WooCommerce Role Based Pricing plugin documentation</a></p>
+<li><p>The <b>ELEX WooCommerce Role Based Pricing</b> plugin. Learn more in <a href="https://nl.wordpress.org/plugins/elex-woocommerce-role-based-pricing-plugin-basic/#description" target="_blank">ELEX WooCommerce Role Based Pricing plugin documentation</a>.</p>
 </li>
-<li><p><a href="webstore-plugin.html">Webstore plugin</a></p>
+<li><p>The Business Central Connector plugin. Learn more in <a href="install-business-central-connector-plugin.html">Install the Business Central Connector plugin</a>.</p>
 </li>
 </ul>
 <h3 id="map-pricing-groups-to-webstore-roles">Map pricing groups to webstore roles</h3>
@@ -172,7 +175,7 @@
 <li><p>On the action bar, select <b>Customer Specific Pricing (ELEX)</b> &gt; <b>Customer Specific Pricing</b>.</p>
 <p>The <b>Customer Specific Pricing</b> page opens.</p>
 </li>
-<li><p>On the action bar, choose <b>New</b>.</p>
+<li><p>On the action bar, select <b>New</b>.</p>
 <p>A new row appears.</p>
 </li>
 <li><p>In <b>Type</b>, specify the type of pricing group, for example, <i>Customer Price Group</i> or <i>Customer Discount Group</i>.</p>
@@ -200,7 +203,7 @@
 <li><p>On the action bar, select <b>Customer Specific Pricing (ELEX)</b> &gt; <b>Role Pricing Customers</b>.</p>
 <p>The <b>Role Pricing Customers</b> page opens.</p>
 </li>
-<li><p>On the action bar, choose <b>New</b>.</p>
+<li><p>On the action bar, select <b>New</b>.</p>
 <p>A new row appears.</p>
 </li>
 <li><p>In <b>Customer No.</b>, select a customer.</p>
@@ -220,11 +223,13 @@
 <li>Manual entries are validated when you leave the field.</li>
 <li>If the webstore is not configured or unavailable, validation is skipped.</li>
 </ul>
-<h4 id="plugin-availability-check">Plugin availability check</h4>
+<p>When the lookup does not display roles, ensure that the plugin is active and responding, that the roles exist in WooCommerce, and that the connection between Business Central and the webstore works. When the validation reports an invalid role, ensure that the role that you entered matches an existing role in WooCommerce, or select the role by using the lookup.</p>
+<h4 id="plugin-availability-verification">Plugin availability verification</h4>
 <p>When opening the <b>Role Pricing Customers</b> page, the WooCommerce Connector verifies that the required plugin is installed in the webstore.</p>
 <p>If the plugin is not available, a prompt provides access to the download page.</p>
 <p>The page cannot be used until the plugin is installed and accessible.</p>
-<p>If the <b>Webstore URL</b> is not configured, the check is skipped.</p>
+<p>If the plugin is installed, but the prompt still appears, ensure that the plugin is active in WordPress and that <b>Webstore URL</b> is correct in Business Central. Learn more in <a href="webstore-url.html">Webstore URL</a>.</p>
+<p>If the <b>Webstore URL</b> is not configured, the verification is skipped.</p>
 <h3 id="synchronize-items-and-customers">Synchronize items and customers</h3>
 <p>After configuration is complete, run item synchronization to apply pricing updates.</p>
 <p>During customer synchronization, the following behavior applies:</p>
@@ -234,9 +239,11 @@
 </ul>
 <p>This behavior ensures that role-based pricing applies only to the intended customers.</p>
 <h2 id="demo-video">Demo video</h2>
-<iframe width="350" height="197" loading="lazy" src="media/videos/customer-specific-pricing/customer-specific-pricing.html" title="Customer specific pricing" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" style="border:1px solid; border-color:#0a0a0a;box-shadow:5px 5px 5px -5px #0a0a0a;border-radius:7px;margin-block-start:1em"></iframe>
+<iframe width="350" height="197" loading="lazy" src="media/videos/customer-specific-pricing/customer-specific-pricing.html" title="Customer specific pricing" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="border:1px solid; border-color:#0a0a0a;box-shadow:5px 5px 5px -5px #0a0a0a;border-radius:7px;margin-block-start:1em"></iframe>
 <h2 id="related-information">Related information</h2>
 <p><a href="additional-paid-features.html">Additional paid features</a><br>
+<a href="b2b-price-list-sync.html">B2B price list sync</a><br>
+<a href="install-business-central-connector-plugin.html">Install the Business Central Connector plugin</a><br>
 <a href="synchronize-items.html">Synchronize items</a><br>
 <a href="synchronize-customers.html">Synchronize customers</a></p>
 <h2 id="feedback">Feedback</h2>

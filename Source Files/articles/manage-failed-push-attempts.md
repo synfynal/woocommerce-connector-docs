@@ -65,6 +65,7 @@ The feature applies to the following records:
 - Item attribute values
 - Customers
 - Coupons
+- Price lists
 
 The feature does not apply to sales orders. Synchronizing sales orders from the webstore to Business Central is unaffected, and pushing order updates back to the webstore is not currently covered by push holds.
 
@@ -81,6 +82,7 @@ The following Webstore Connectors pages show these fields:
 - <b>Item Attribute Value Webstore Connectors</b>
 - <b>Customer Webstore Connectors</b>
 - <b>Coupon Webstore Connectors</b>
+- <b>Price List Webstore Connectors</b>
 
 The <b>Push On Hold</b> field is also available on the following pages:
 

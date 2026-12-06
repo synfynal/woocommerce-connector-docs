@@ -1,10 +1,11 @@
 {
+  "docfx_version": "2.81.0+ba844df625370a6bd7c1ecab0d0ec4d1d9128ac4",
   "sitemap": {
     "baseUrl": "https://help.synfynal.com/",
     "changefreq": "weekly",
     "priority": 0.5
   },
-  "source_base_path": "D:/Synfynal/woocommerce-connector-docs/Source Files",
+  "source_base_path": "D:/Personal/synfynal/woocommerce-connector-docs/Source Files",
   "xrefmap": "xrefmap.yml",
   "files": [
     {
@@ -84,6 +85,16 @@
       "output": {
         ".html": {
           "relative_path": "articles/automatic-synchronization.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/b2b-price-list-sync.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/b2b-price-list-sync.html"
         }
       },
       "version": ""
@@ -184,6 +195,16 @@
       "output": {
         ".html": {
           "relative_path": "articles/customer-note-sync.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/customer-role-filter.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/customer-role-filter.html"
         }
       },
       "version": ""
@@ -334,6 +355,16 @@
       "output": {
         ".html": {
           "relative_path": "articles/index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/install-business-central-connector-plugin.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/install-business-central-connector-plugin.html"
         }
       },
       "version": ""
@@ -3290,6 +3321,16 @@
     },
     {
       "type": "Conceptual",
+      "source_relative_path": "articles/require-customer-credentials.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/require-customer-credentials.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
       "source_relative_path": "articles/return-orders.md",
       "output": {
         ".html": {
@@ -3610,6 +3651,26 @@
     },
     {
       "type": "Conceptual",
+      "source_relative_path": "articles/webstore-customer-credentials.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/webstore-customer-credentials.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "articles/webstore-dimensions.md",
+      "output": {
+        ".html": {
+          "relative_path": "articles/webstore-dimensions.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
       "source_relative_path": "articles/webstore-list-cache-time.md",
       "output": {
         ".html": {
@@ -3634,16 +3695,6 @@
       "output": {
         ".html": {
           "relative_path": "articles/webstore-payment-methods.html"
-        }
-      },
-      "version": ""
-    },
-    {
-      "type": "Conceptual",
-      "source_relative_path": "articles/webstore-plugin.md",
-      "output": {
-        ".html": {
-          "relative_path": "articles/webstore-plugin.html"
         }
       },
       "version": ""

@@ -6,7 +6,7 @@ product: WooCommerce Connector Help
 version: 1.0
 audience: external
 localization differences: No
-date: 5/31/2025
+date: 12/06/2026
 ---
 
 <!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD033 MD060 -->
@@ -28,7 +28,7 @@ To use the image synchronization feature, you must enable the feature on the <b>
 
    <i>Would you like to temporarily enable this feature in this Sandbox environment for free?</i>
 
-1. To proceed, choose <b>Yes</b>.
+1. To proceed, select <b>Yes</b>.
 
    The feature is enabled.
 

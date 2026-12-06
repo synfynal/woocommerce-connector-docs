@@ -54,10 +54,10 @@
       }
     ],
     "overwrite": [],
-    "dest": "D:/Synfynal/woocommerce-connector-docs/docs",
+    "dest": "D:/personal/synfynal/woocommerce-connector-docs/docs",
     "template": [
       "default",
-      "D:/Synfynal/woocommerce-connector-docs/Templates/SingulinkFX/singulinkfx"
+      "D:/personal/synfynal/woocommerce-connector-docs/Templates/SingulinkFX/singulinkfx"
 
     ],
     "postProcessors": [ 

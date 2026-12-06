@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+
+    <head>
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+      <title>B2B price list sync | WooCommerce Connector Help </title>
+      <meta name="viewport" content="width=device-width">
+      <meta name="title" content="B2B price list sync | WooCommerce Connector Help ">
+      <meta name="description" content="Learn how to synchronize Business Central sales price lists and customer groups with your webstore by using the B2B Price List Sync module and the Business Central Connector plugin.">
+      <meta name="generator" content="docfx ">
+      <link rel="shortcut icon" href="../articles/media/favicon.ico">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/night-owl.min.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css" integrity="sha384-EvBWSlnoFgZlXJvpzS+MAUEjvN7+gcCwH+qh7GRFOGgZO0PuwOFro7qPOJnLfe7l" crossorigin="anonymous">
+      <link rel="stylesheet" href="../styles/config.css">
+      <link rel="stylesheet" href="../styles/singulink.css">
+      <link rel="stylesheet" href="../styles/main.css">
+      <meta property="docfx:navrel" content="../toc.html">
+      <meta property="docfx:tocrel" content="TOC.html">
+  
+  <meta property="docfx:rel" content="../">
+  <meta property="docfx:newtab" content="true">
+    </head>
+    <body>
+        <!-- Header required for docfx anchor scroll to work -->
+        <header id="head"></header>
+        <div class="top-navbar">
+            <a class="burger-icon" onclick="toggleMenu()">
+                <svg name="Hamburger" style="vertical-align: middle;" width="34" height="34" viewbox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M20 6H4V9H20V6ZM4 10.999H20V13.999H4V10.999ZM4 15.999H20V18.999H4V15.999Z"></path></svg>
+            </a>
+
+
+            <a class="brand" href="../index.html">
+              <img src="../articles/media/logo.png" alt="Synfynal logo" class="logomark">
+              <span class="brand-title"></span>
+            </a>        </div>
+
+        <div class="body-content">
+            <div id="blackout" class="blackout" onclick="toggleMenu()"></div>
+
+            <nav id="sidebar" role="navigation">
+                <div class="sidebar">
+
+                    <div>
+                      <div class="mobile-hide">
+
+                        <a class="brand" href="../index.html">
+                          <img src="../articles/media/logo.png" alt="Synfynal logo" class="logomark">
+                          <span class="brand-title"></span>
+                        </a>                      </div>
+
+                      <div class="sidesearch">
+                        <form id="search" role="search" class="search">
+                            <i class="bi bi-search search-icon"></i>
+                            <input type="text" id="search-query" placeholder="Search" autocomplete="off">
+                        </form>
+                      </div>
+
+                      <div id="navbar">
+                      </div>
+                    </div>                    <div class="sidebar-item-separator"></div>
+
+                        <div id="sidetoggle">
+                          <div id="sidetoc"></div>
+                        </div>
+                </div>
+                <div class="footer">
+  © 2026 by Synfynal
+  
+                </div>                <div class="footer-image"><a href="https://www.synfynal.com/"><img src="../articles/media/40.png" alt="Synfynal logo"></a></div>
+            </nav>
+
+            <main class="main-panel">
+
+                <div id="search-results" style="display: none;">
+                  <h2 class="search-list">Search Results for <span></span></h2>
+                  <div class="sr-items">
+                    <p><i class="bi bi-hourglass-split index-loading"></i></p>
+                  </div>
+                  <ul id="pagination" data-first=First data-prev=Previous data-next=Next data-last=Last></ul>
+                </div>
+ 
+
+                <div role="main" class="hide-when-search">
+
+                        <div class="subnav navbar navbar-default">
+                          <div class="container hide-when-search" id="breadcrumb">
+                            <ul class="breadcrumb">
+                              <li></li>
+                            </ul>
+                          </div>
+                        </div>
+
+
+                    <article class="content wrap" id="_content" data-uid="">
+<h1 id="b2b-price-list-sync">B2B price list sync</h1>
+<!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD033 MD060 -->
+<!--// cspell:ignore  markdownlint allowfullscreen keyframes woocommerce webstore webstores ELEX Polylang -->
+
+<p>The WooCommerce Connector provides the capability to keep the sales price lists and customer groups of Business Central in sync with your webstore. The business-to-business (B2B) Price List Sync module sends the prices that you maintain in Business Central to your webstore, and the Business Central Connector plugin applies the prices to each customer in the webstore.</p>
+<div class="NOTE">
+<h5>Note</h5>
+<p><b>Note</b>:<br>The B2B Price List Sync feature is only available as a separately purchased module. Learn more in <a href="additional-paid-features.html">Additional paid features</a>.</p>
+</div>
+<h2 id="select-a-pricing-module">Select a pricing module</h2>
+<p>The WooCommerce Connector provides two separate paid options for customer-specific prices.</p>
+<p>Select the option that fits your webstore:</p>
+<ul>
+<li><p>Customer specific pricing: Synchronize item prices between Business Central and your webstore by using the <b>ELEX WooCommerce Role Based Pricing</b> plugin. Learn more in <a href="customer-specific-pricing.html">Customer specific pricing</a>.</p>
+</li>
+<li><p>B2B price list sync: Synchronize Business Central sales price lists and customer groups with your webstore by using the Business Central Connector plugin.</p>
+</li>
+</ul>
+<p>You can turn on both modules for the same webstore. However, this configuration is not advised because both modules serve a similar purpose.</p>
+<h2 id="key-benefits">Key benefits</h2>
+<p>The following list describes the key benefits of this feature:</p>
+<ul>
+<li>One source of prices: Maintain your sales price lists in Business Central and synchronize the lists with your webstore.</li>
+<li>Customer-specific prices: Each customer sees the price that applies to that customer after signing in, on the product page, in the cart, and at checkout.</li>
+<li>Price lists as you keep them in Business Central: A price list can be assigned to all customers, one customer, a customer price group, or a customer discount group. Quantity breaks, line discounts, and starting and ending dates carry over to the webstore.</li>
+<li>Customer groups that follow: The customer price group and the customer discount group of each customer synchronize from Business Central.</li>
+<li>Orders that keep their prices: A placed order keeps the price that the customer was charged. Refunds use the amounts of the order.</li>
+</ul>
+<h2 id="requirements">Requirements</h2>
+<p>B2B price list sync requires the following:</p>
+<ul>
+<li>The B2B Price List Sync paid feature is turned on.</li>
+<li>The new sales pricing experience is turned on in Business Central.</li>
+<li>The Business Central Connector plugin, version 2.0.0 or later, is installed and active in your webstore. Learn more in <a href="install-business-central-connector-plugin.html">Install the Business Central Connector plugin</a>.</li>
+<li>The pricing module of the plugin is turned on in your webstore. Learn more in <a href="install-business-central-connector-plugin.html">Install the Business Central Connector plugin</a>.</li>
+<li>Your webstore uses WooCommerce 8.0 or later. Learn more in <a href="system-compatibility-supported-versions.html">Compatibility and supported versions</a>.</li>
+</ul>
+<h2 id="how-synchronization-works">How synchronization works</h2>
+<p>When the <b>Price Lists</b> field under <b>Push Data to Webstore</b> is set to <i>Mapped Only</i>, the WooCommerce Connector pushes the price lists that you select on the <b>Webstore Price List Mapping</b> page.</p>
+<p>Before the WooCommerce Connector pushes a price list, the WooCommerce Connector pushes the following records in the same synchronization:</p>
+<ol>
+<li>The item discount groups, the customer price groups, and the customer discount groups.</li>
+<li>The customer price group and the customer discount group of each customer that is mapped to the webstore.</li>
+</ol>
+<p>The webstore rejects a price list that refers to an unknown group, so the groups are prerequisites for price lists.</p>
+<p>When the <b>Price Lists</b> field under <b>Pull Data from Webstore</b> is set to <i>All</i>, the WooCommerce Connector pulls the price lists that are created in the webstore.</p>
+<p>For each price list that Business Central does not yet have, the WooCommerce Connector performs the following actions:</p>
+<ul>
+<li>Creates a sales price list. The code of the price list comes from the number series that is specified in <b>Price List Nos.</b> on the <b>Sales &amp; Receivables Setup</b> page.</li>
+<li>Creates the lines of the price list.</li>
+<li>Creates an item discount group, a customer price group, or a customer discount group for each group code that Business Central does not yet have. The name of the group in the webstore becomes the description of the group in Business Central.</li>
+<li>Skips a line when the item, the item variant, or the customer of the line is not mapped to Business Central. The reason appears in <b>Last Sync. Error</b> on the <b>Webstore Price List Mapping</b> page.</li>
+</ul>
+<p>When you specify a pull synchronization start date for price lists, the WooCommerce Connector pulls the price lists that changed in the webstore from that date. The WooCommerce Connector uses the start date until the first successful pull of price lists.</p>
+<p>The following behavior also applies:</p>
+<ul>
+<li>Price lists synchronize together with items, in the same job that synchronizes items. No additional job queue entry is required.</li>
+<li>A price list that is assigned to a customer, and the group membership of a customer, depend on the customer synchronization. When the customer is not yet mapped to the webstore, the WooCommerce Connector skips the price list, shows the reason in <b>Last Sync. Error</b>, and tries again in the next synchronization.</li>
+<li>When a price list did not change in Business Central, the WooCommerce Connector does not send the price list again. A change that the WooCommerce Connector pulled from the webstore is not pushed back.</li>
+<li>A price list that Business Central sent is mastered in Business Central. The next synchronization overwrites the changes that you make to the price list in the webstore, including the price rules that you add to the price list in the webstore.</li>
+<li>The <b>Defines</b> field of a price list line determines what the WooCommerce Connector sends for the line: a price, a discount, or both when <b>Defines</b> is <i>Price &amp; Discount</i>.</li>
+<li>The <b>Allow Line Disc.</b> field of a price list and of a price list line synchronizes to the webstore.</li>
+<li>When you clear the customer price group or the customer discount group of a customer in Business Central, the WooCommerce Connector clears the group of the customer in the webstore.</li>
+<li>When you use product variations as items, each product variation is a separate item in Business Central, and a line for that item applies to the product variation in the webstore. Learn more in <a href="product-variations-as-items.html">Product variations as items</a>.</li>
+<li>A price list can be used in several webstores. Each webstore keeps its own <b>Webstore ID</b> for the price list.</li>
+<li>When you clear the <b>Use in Webstore</b> checkbox, the price list stays in the webstore. The WooCommerce Connector keeps the <b>Webstore ID</b>, so that selecting the checkbox again resumes the synchronization instead of creating a second price list.</li>
+<li>When a push fails repeatedly, the WooCommerce Connector puts the price list on hold, the same as for items and coupons. Learn more in <a href="manage-failed-push-attempts.html">Manage failed push attempts</a>.</li>
+</ul>
+<h2 id="price-lists-that-you-can-use-in-a-webstore">Price lists that you can use in a webstore</h2>
+<p>The price list must meet the following conditions:</p>
+<ul>
+<li>The price list is a sales price list.</li>
+<li>The price list is assigned to all customers, to a customer, to a customer price group, or to a customer discount group. Price lists that are assigned to a campaign or to a contact are not supported.</li>
+<li><b>Allow Updating Defaults</b> is turned off.</li>
+<li><b>Allow Invoice Disc.</b> is turned off.</li>
+<li><b>Currency Code</b> is blank.</li>
+<li><b>Price Includes VAT</b> is turned off, and <b>VAT Bus. Posting Gr. (Price)</b> is blank.</li>
+</ul>
+<p>Each line of the price list must meet the following conditions:</p>
+<ul>
+<li>The assignment of the line matches the assignment of the price list.</li>
+<li><b>Product Type</b> is <i>Item</i> or <i>Item Discount Group</i>.</li>
+<li><b>Unit of Measure Code</b> is blank, and the item uses the same unit of measure for sales and for the base unit. When the units differ, the quantity tiers of the price list shift.</li>
+<li><b>Cost Factor</b> is <i>0</i>, and <b>Work Type Code</b> and <b>Currency Code</b> are blank.</li>
+<li><b>Price Includes VAT</b> is turned off.</li>
+<li><b>Product No.</b> is blank only when the price list defines a discount.</li>
+<li><b>Product Type</b> is <i>Item Discount Group</i> only when the price list defines a discount.</li>
+<li><b>Minimum Quantity</b> and <b>Line Discount %</b> have four decimal places or fewer.</li>
+<li>A group code contains only letters, numbers, hyphens, and underscores, and has 20 characters or fewer.</li>
+</ul>
+<p>The customers and items of the price list must exist in the webstore:</p>
+<ul>
+<li>When the price list is assigned to a customer, the customer is mapped to the webstore.</li>
+<li>Each item or item variant on a line is mapped to the webstore. When an item is not yet in the webstore, the WooCommerce Connector sends the line after the item exists in the webstore.</li>
+</ul>
+<p>The WooCommerce Connector never creates an item or a customer in the webstore for a price list.</p>
+<p>When you select <b>Use in Webstore</b> for a price list that does not meet a condition, Business Central displays an error that names the condition. Business Central applies the same conditions when you change a price list, or a line of a price list, that is used in a webstore. A value that does not meet a condition cannot be saved.</p>
+<p>For example, the default price list of Business Central has <b>Allow Updating Defaults</b> turned on. When you select <b>Use in Webstore</b> for the default price list, the following message appears:</p>
+<p><i>Allow Updating Defaults must be equal to 'No' in Price List: Code=S-PLS00001. Current value is 'Yes'.</i></p>
+<p>Create a dedicated price list for the prices that you send to your webstore.</p>
+<h2 id="webstore-price-list-mapping-page">Webstore Price List Mapping page</h2>
+<p>On the <b>Webstore Price List Mapping</b> page, you select the price lists that you want to synchronize with a webstore.</p>
+<p>The page is available from the role center. On the role center menu, select <b>WooCommerce</b> &gt; <b>Price Lists</b>.</p>
+<p>The page shows the following columns for each price list:</p>
+<ul>
+<li><b>Code</b>, <b>Description</b>, <b>Assign-to Type</b>, <b>Assign-to No.</b>, <b>Defines</b>, <b>Status</b>, <b>Starting Date</b>, and <b>Ending Date</b>: The values of the price list in Business Central.</li>
+<li><b>Use in Webstore</b>: Specifies whether the price list is synchronized with the webstore.</li>
+<li><b>Webstore ID</b>: The ID of the price list in the webstore.</li>
+<li><b>Last Synced</b> and <b>Last Sync. Error</b>: The result of the latest synchronization.</li>
+</ul>
+<p>A price list that has the <i>Draft</i>, <i>Active</i>, or <i>Inactive</i> status in Business Central has the same status in the webstore.</p>
+<h2 id="b2b-price-list-information-in-factboxes">B2B price list information in FactBoxes</h2>
+<p>The following FactBoxes show information about B2B price lists:</p>
+<ul>
+<li><b>Price List Lines</b> on the <b>Webstore Price List Mapping</b> page: The FactBox shows the lines of the selected price list.</li>
+<li><b>Webstore Item - Details</b> on the <b>Webstore Item Mapping</b> page: In the <b>Price</b> section, <b>Item Disc. Group</b> shows the item discount group of the item. <b>B2B Price Lists</b> shows the sales price lists that are used in the webstore and have a line for the item. Select <b>Show</b> to open the price lists. When no price list used in the webstore has a line for the item, a message states that no price list has a line for the item.</li>
+<li><b>Webstore Customer - Details</b> on the <b>Webstore Customer Mapping</b> page: In the <b>Pricing</b> section, <b>Customer Price Group</b> and <b>Customer Disc. Group</b> show the customer groups of the customer.</li>
+</ul>
+<h2 id="set-up-b2b-price-list-sync">Set up B2B price list sync</h2>
+<p>The <b>Synchronize Price Lists</b> toggle on the <b>WooCommerce Connector Setup</b> page controls whether a webstore uses price lists. When <b>Synchronize Price Lists</b> is turned on, the <b>Price Lists</b> fields and the <b>Webstore Price List Mapping</b> action are available. When <b>Synchronize Price Lists</b> is turned off, the <b>Price Lists</b> fields and the <b>Webstore Price List Mapping</b> action are not available.</p>
+<p>To set up B2B price list sync, perform the following tasks:</p>
+<ol>
+<li>Turn on the B2B Price List Sync feature.</li>
+<li>Install the Business Central Connector plugin and turn on the pricing module in your webstore. Learn more in <a href="install-business-central-connector-plugin.html">Install the Business Central Connector plugin</a>.</li>
+<li>Turn on the synchronization of price lists.</li>
+<li>Set the synchronization of price lists.</li>
+<li>Select the price lists for the webstore.</li>
+<li>Synchronize the price lists.</li>
+</ol>
+<h3 id="to-turn-on-the-b2b-price-list-sync-feature">To turn on the B2B Price List Sync feature</h3>
+<ol>
+<li><p>Select <b>Search</b> (<kbd>Alt</kbd>+<kbd>Q</kbd>) <img src="media/ui-search/search_small.png" alt="Tell me what you want to do">, enter <i>woocommerce connector feature management</i>, and then select the related link.</p>
+<p>The <b>WooCommerce Connector Feature Management</b> page opens.</p>
+</li>
+<li><p>On the <i>B2B Price List Sync</i> record, select <b>Try it out</b>.</p>
+<p>A dialog box appears with the following message:</p>
+<p><i>Would you like to temporarily enable this feature in this Sandbox environment for free?</i></p>
+</li>
+<li><p>Select <b>Yes</b>.</p>
+<p>The <b>Status</b> of the <i>B2B Price List Sync</i> record changes to <i>Enabled</i>.</p>
+</li>
+</ol>
+<h3 id="to-turn-on-the-synchronization-of-price-lists">To turn on the synchronization of price lists</h3>
+<ol>
+<li><p>Select <b>Search</b> (<kbd>Alt</kbd>+<kbd>Q</kbd>) <img src="media/ui-search/search_small.png" alt="Tell me what you want to do">, enter <i>woocommerce connector setup</i>, and then select the related link.</p>
+<p>The <b>WooCommerce Connector Setup</b> page opens.</p>
+</li>
+<li><p>If multiple setups exist, select the setup that you want to configure, and then on the action bar, select <b>Manage</b> &gt; <b>Edit</b>.</p>
+<p>The <b>WooCommerce Connector Setup</b> page opens.</p>
+</li>
+<li><p>On the <b>Advanced Features</b> FastTab, under <b>B2B Price Lists</b>, turn on the <b>Synchronize Price Lists</b> toggle.</p>
+</li>
+</ol>
+<h3 id="to-set-the-synchronization-of-price-lists">To set the synchronization of price lists</h3>
+<ol>
+<li><p>On the <b>WooCommerce Connector Setup</b> page, on the <b>Synchronization</b> FastTab, in <b>Price Lists</b> under <b>Push Data to Webstore</b>, specify one of the following options:</p>
+<ul>
+<li><p><i>Mapped Only</i>: The WooCommerce Connector pushes the price lists that you select on the <b>Webstore Price List Mapping</b> page.</p>
+</li>
+<li><p><i>None</i>: The WooCommerce Connector does not push price lists.</p>
+</li>
+</ul>
+</li>
+<li><p>In <b>Price Lists</b> under <b>Pull Data from Webstore</b>, specify one of the following options:</p>
+<ul>
+<li><p><i>All</i>: The WooCommerce Connector pulls the price lists that are created in the webstore.</p>
+</li>
+<li><p><i>None</i>: The WooCommerce Connector does not pull price lists.</p>
+</li>
+</ul>
+</li>
+<li><p>Optional. In <b>Price List</b> under <b>Pull Synchronization Start Date</b>, enter the date from which you want the WooCommerce Connector to pull the price lists that changed in the webstore.</p>
+</li>
+</ol>
+<h3 id="to-select-the-price-lists-for-a-webstore">To select the price lists for a webstore</h3>
+<ol>
+<li><p>Select <b>Search</b> (<kbd>Alt</kbd>+<kbd>Q</kbd>) <img src="media/ui-search/search_small.png" alt="Tell me what you want to do">, enter <i>woocommerce connector setup</i>, and then select the related link.</p>
+<p>The <b>WooCommerce Connector Setup</b> page opens.</p>
+</li>
+<li><p>If multiple setups exist, select the setup that you want to configure, and then on the action bar, select <b>Manage</b> &gt; <b>View</b>.</p>
+<p>The <b>WooCommerce Connector Setup</b> page opens.</p>
+</li>
+<li><p>On the action bar, select <b>Data</b> &gt; <b>Webstore Price List Mapping</b>.</p>
+<p>The <b>Webstore Price List Mapping</b> page opens.</p>
+</li>
+<li><p>For each price list that you want to synchronize with the webstore, select the <b>Use in Webstore</b> checkbox.</p>
+</li>
+</ol>
+<h3 id="to-link-a-price-list-to-an-existing-price-list-in-the-webstore">To link a price list to an existing price list in the webstore</h3>
+<ol>
+<li><p>Open the <b>Webstore Price List Mapping</b> page.</p>
+</li>
+<li><p>For each price list that exists in Business Central and in your webstore, in <b>Webstore ID</b>, select the lookup button, and then select the price list in the webstore.</p>
+</li>
+</ol>
+<h3 id="to-synchronize-selected-price-lists">To synchronize selected price lists</h3>
+<ol>
+<li><p>Open the <b>Webstore Price List Mapping</b> page.</p>
+</li>
+<li><p>Select the price lists that you want to synchronize, and then on the action bar, select <b>Synchronization</b> &gt; <b>Synchronize Selected</b>.</p>
+<p>The WooCommerce Connector synchronizes the selected price lists. The <b>Last Synced</b> field shows the time of the synchronization, and the <b>Webstore ID</b> field is populated for each price list that the WooCommerce Connector created in the webstore.</p>
+<p>To review the result of a synchronization, select <b>Synchronization</b> &gt; <b>Webstore Activity Log</b>.</p>
+</li>
+</ol>
+<h2 id="plugin-verification">Plugin verification</h2>
+<p>Before price lists synchronize, the WooCommerce Connector verifies the Business Central Connector plugin in the webstore.</p>
+<p>The verification displays a separate message for each of the following situations:</p>
+<ul>
+<li>The plugin is not installed. The message says to install the Business Central Connector plugin. Learn more in <a href="install-business-central-connector-plugin.html#to-install-the-plugin">To install the plugin</a>.</li>
+<li>The plugin is installed, but the version is earlier than 2.0.0. The message says to update the plugin to version 2.0.0 or later. Learn more in <a href="install-business-central-connector-plugin.html#to-update-the-plugin">To update the plugin</a>.</li>
+<li>The plugin is installed, but the pricing module of the plugin is turned off. The message says to turn on pricing. Learn more in <a href="install-business-central-connector-plugin.html#to-turn-on-the-pricing-module-in-the-webstore">To turn on the pricing module in the webstore</a>.</li>
+</ul>
+<p>When the message says that the plugin is not installed, but the plugin is installed, ensure that the plugin is active in WordPress and that <b>Webstore URL</b> is correct in Business Central. Learn more in <a href="webstore-url.html">Webstore URL</a>.</p>
+<p>When the synchronization runs from a job queue entry, the WooCommerce Connector adds one failure entry to the activity log for each run and does not display a message.</p>
+<p>When you have multiple webstores, the WooCommerce Connector verifies each webstore separately. For example, price lists synchronize for a webstore that has the required plugin version, and the WooCommerce Connector reports that the plugin is too old for a webstore that has an earlier version.</p>
+<p>When the webstore returns a permission error, the WooCommerce Connector shows a setup error. Ensure that the user of the API consumer key has the permission to manage WooCommerce. Learn more in <a href="api-consumer-key-consumer-secret.html">API consumer key and consumer secret</a>.</p>
+<h2 id="limitations">Limitations</h2>
+<p>The following limitations apply to B2B price list sync:</p>
+<ul>
+<li>Prices that include VAT are not supported.</li>
+<li>Price lists that use a currency are not supported.</li>
+<li>Price lists that are assigned to a campaign or to a contact, and price lists that have a different assignment on each line, are not supported.</li>
+<li>Lines for resources, resource groups, service costs, and general ledger accounts are not supported.</li>
+<li>Order-level invoice discounts are not supported.</li>
+<li>When you delete an item discount group in Business Central, the item discount group is not deleted from the webstore. The webstore refuses to delete a discount group while a price rule uses the discount group, and the WooCommerce Connector reports an error.</li>
+</ul>
+<h2 id="related-information">Related information</h2>
+<p><a href="additional-paid-features.html">Additional paid features</a><br>
+<a href="customer-specific-pricing.html">Customer specific pricing</a><br>
+<a href="item-prices.html">Item prices</a><br>
+<a href="install-business-central-connector-plugin.html">Install the Business Central Connector plugin</a></p>
+<h2 id="feedback">Feedback</h2>
+<p>To send feedback about this page, select the following link:</p>
+<p><a href="mailto:srdjan@synfynal.com?subject=Documentation%20Feedback%20Product%20Docs:%20b2b-price-list-sync">srdjan@synfynal.com</a></p>
+
+</article>
+                </div>
+
+                <div class="copyright-footer">
+                    <span>&#169; 2026 by Synfynal<br><a href="https://www.synfynal.com/"><img src="../articles/media/40copyright-footer.png" alt="Synfynal logo" style="display:block;margin-left:auto;margin-right:auto"></a></span>
+                </div>
+            </main>
+        </div>
+
+
+        <script src="https://code.jquery.com/jquery-3.6.3.min.js" integrity="sha256-pvPw+upLPUjgMXY0G+8O0xUf+/Im1MZjXxxgOcBQBXU=" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js" integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+" crossorigin="anonymous"></script>
+        <script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"></script>
+        <script type="text/javascript" src="../styles/jquery.twbsPagination.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/mark.js@8.11.1/dist/jquery.mark.min.js"></script>
+        <script type="text/javascript" src="../styles/url.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/anchor-js@5.0.0/anchor.min.js"></script>
+        <script type="text/javascript" src="../styles/docfx.js"></script>
+        <script type="text/javascript" src="../styles/main.js"></script>
+        <script type="text/javascript" src="../styles/singulink.js"></script>    </body>
+</html>

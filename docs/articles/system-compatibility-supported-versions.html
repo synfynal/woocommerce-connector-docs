@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <!--[if IE]><![endif]-->
 <html>
 
@@ -12,10 +12,10 @@
       <meta name="generator" content="docfx ">
       <link rel="shortcut icon" href="../articles/media/favicon.ico">
       <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
       <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
       <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
       <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
       <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/night-owl.min.css">
@@ -85,7 +85,7 @@
                   <div class="sr-items">
                     <p><i class="bi bi-hourglass-split index-loading"></i></p>
                   </div>
-                  <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+                  <ul id="pagination" data-first=First data-prev=Previous data-next=Next data-last=Last></ul>
                 </div>
  
 
@@ -103,7 +103,7 @@
                     <article class="content wrap" id="_content" data-uid="">
 <h1 id="compatibility-and-supported-versions">Compatibility and supported versions</h1>
 <!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD033 MD060 -->
-<!--// cspell:ignore  markdownlint allowfullscreen keyframes -->
+<!--// cspell:ignore  markdownlint allowfullscreen keyframes webstore ELEX -->
 
 <p>Learn about the system requirements and supported versions for the WooCommerce Connector. It is recommended that you review these requirements before installation or upgrading to avoid compatibility issues.</p>
 <h2 id="microsoft-dynamics-365-business-central-support">Microsoft Dynamics 365 Business Central support</h2>
@@ -118,10 +118,53 @@
 <p>The WooCommerce Connector does not support the synchronization of WooCommerce composite products because these products are not a standard WooCommerce option.</p>
 <h2 id="wordpress">WordPress</h2>
 <p>The WooCommerce Connector supports WordPress 4.4 or later.</p>
+<h2 id="business-central-connector-plugin">Business Central Connector plugin</h2>
+<p>Some WooCommerce Connector features need the Business Central Connector plugin in your webstore. Learn more in <a href="install-business-central-connector-plugin.html">Install the Business Central Connector plugin</a>.</p>
+<p>The Business Central Connector plugin version 2.0.0 and later supports the following versions:</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Minimum version</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WordPress</td>
+<td>6.7</td>
+</tr>
+<tr>
+<td>PHP</td>
+<td>8.1</td>
+</tr>
+<tr>
+<td>WooCommerce</td>
+<td>7.9, and 8.0 for price lists</td>
+</tr>
+</tbody>
+</table>
+<p>The minimum versions in this section apply only to the features that need the plugin. All other WooCommerce Connector features require the WooCommerce and WordPress versions that are described in the preceding sections.</p>
+<h3 id="plugin-compatibility-with-woocommerce-connector-features">Plugin compatibility with WooCommerce Connector features</h3>
+<p>The following table shows the WooCommerce Connector features that need a minimum version of the Business Central Connector plugin.</p>
+<table>
+<thead>
+<tr>
+<th>WooCommerce Connector feature</th>
+<th>Minimum plugin version</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B2B Price List Sync</td>
+<td>2.0.0</td>
+</tr>
+</tbody>
+</table>
 <h2 id="microsoft-dynamics-nav">Microsoft Dynamics NAV</h2>
 <p>The WooCommerce Connector is not supported with Microsoft Dynamics NAV.</p>
 <h2 id="related-information">Related information</h2>
-<p><a href="getting-started.html">Getting started</a></p>
+<p><a href="getting-started.html">Getting started</a><br>
+<a href="install-business-central-connector-plugin.html">Install the Business Central Connector plugin</a></p>
 <h2 id="feedback">Feedback</h2>
 <p>To send feedback about this page, select the following link:</p>
 <p><a href="mailto:srdjan@synfynal.com?subject=Documentation%20Feedback%20Product%20Docs:%20system-compatibility-supported-versions">srdjan@synfynal.com</a></p>

@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <!--[if IE]><![endif]-->
 <html>
 
@@ -8,14 +8,14 @@
       <title>Customer mapping | WooCommerce Connector Help </title>
       <meta name="viewport" content="width=device-width">
       <meta name="title" content="Customer mapping | WooCommerce Connector Help ">
-      <meta name="description" content="Learn about customer mapping">
+      <meta name="description" content="Learn how to map customers between your webstore and Business Central, and how WooCommerce generates a missing username and password.">
       <meta name="generator" content="docfx ">
       <link rel="shortcut icon" href="../articles/media/favicon.ico">
       <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
       <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
       <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
       <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
       <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/night-owl.min.css">
@@ -85,7 +85,7 @@
                   <div class="sr-items">
                     <p><i class="bi bi-hourglass-split index-loading"></i></p>
                   </div>
-                  <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+                  <ul id="pagination" data-first=First data-prev=Previous data-next=Next data-last=Last></ul>
                 </div>
  
 
@@ -106,7 +106,8 @@
 <!--// cspell:ignore  markdownlint allowfullscreen keyframes woocommerce webstore autoplay -->
 
 <p>The WooCommerce Connector provides the capability to map the specific customers that you want to synchronize between your webstore and Business Central. Customer mapping ensures that customer data appears in both platforms and that unnecessary duplicates are not created.</p>
-<p>To assist with customer mapping, the WooCommerce Connector includes a suggest customer mapping feature that automatically maps customers between your webstore and Business Central based on their names. To learn more, go to <a href="suggest-customer-mapping.html">Suggest customer mapping</a>.</p>
+<p>To assist with customer mapping, the WooCommerce Connector includes a suggest customer mapping feature that automatically maps customers between your webstore and Business Central based on their names. Learn more in <a href="suggest-customer-mapping.html">Suggest customer mapping</a>.</p>
+<p>A customer does not need a username and a password in Business Central to be mapped. When you leave <b>Username</b> or <b>Password</b> blank, WooCommerce generates the missing value when the WooCommerce Connector creates the customer in your webstore. Learn more in <a href="webstore-customer-credentials.html">Webstore customer credentials</a>.</p>
 <h2 id="to-map-customers">To map customers</h2>
 <ol>
 <li><p>Select <b>Search</b> (<kbd>Alt</kbd>+<kbd>Q</kbd>) <img src="media/ui-search/search_small.png" alt="Tell me what you want to do">, enter <i>woocommerce connector setup</i>, and then select the related link.</p>
@@ -115,23 +116,22 @@
 <li><p>If you have multiple setups, select the one for which you want to map customers, and then on the action bar, select <b>Manage</b> &gt; <b>View</b>.</p>
 <p>The <b>WooCommerce Connector Setup</b> page opens.</p>
 </li>
-<li><p>On the action bar, choose <b>Data</b> &gt; <b>Webstore Customer Mapping</b>.</p>
+<li><p>On the action bar, select <b>Data</b> &gt; <b>Webstore Customer Mapping</b>.</p>
 <p>The <b>Webstore Customer Mapping</b> page opens.</p>
 </li>
 <li><p>For each Business Central customer that you want to appear in your webstore, perform the following steps:</p>
 <ol type="a">
- <li>In <b>Username</b>, specify the customer's username.</li>
- <li>In <b>Password</b>, specify the customer's password.</li>
- <li>Select the <b>Webstore Customer</b> checkbox.<br>
+ <li><p>(Optional) In <b>Username</b>, specify the customer's username.</p></li>
+ <li><p>(Optional) In <b>Password</b>, specify the customer's password.</p></li>
+ <li><p>Select the <b>Webstore Customer</b> checkbox.</p>
    <p>During synchronization, the WooCommerce Connector creates the customers in your webstore.</p>
-   <p>If a customer in Business Central was previously mapped to a WooCommerce customer, the WooCommerce Connector synchronizes that record instead.</p>
-   <p>When a customer is created in your webstore, the customer is sent an email with an invite link.</p></li>
- <li>To map a Business Central customer to an existing customer in your webstore, in <b>Webstore ID</b>, specify the respective Webstore ID.</li>
+   <p>If a customer in Business Central was previously mapped to a WooCommerce customer, the WooCommerce Connector synchronizes that record instead.</p></li>
+ <li><p>To map a Business Central customer to an existing customer in your webstore, in <b>Webstore ID</b>, specify the respective Webstore ID.</p></li>
 </ol>
 </li>
 </ol>
 <h2 id="demo-video">Demo video</h2>
-<iframe width="350" height="197" loading="lazy" src="media/videos/customer-mapping/customer-mapping.html" title="Customer mapping" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" style="border:1px solid; border-color:#0a0a0a;box-shadow:5px 5px 5px -5px #0a0a0a;border-radius:7px;margin-block-start:1em"></iframe>
+<iframe width="350" height="197" loading="lazy" src="media/videos/customer-mapping/customer-mapping.html" title="Customer mapping" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="border:1px solid; border-color:#0a0a0a;box-shadow:5px 5px 5px -5px #0a0a0a;border-radius:7px;margin-block-start:1em"></iframe>
 <h2 id="related-information">Related information</h2>
 <p><a href="set-up-woocommerce-connector.html">Set up the WooCommerce Connector</a><br>
 <a href="customers.html">Customers</a></p>

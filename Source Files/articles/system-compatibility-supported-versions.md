@@ -6,11 +6,11 @@ product: WooCommerce Connector Help
 version: 1.0
 audience: external
 localization differences: No
-date: 3/30/2025
+date: 12/06/2026
 ---
 
 <!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD033 MD060 -->
-<!--// cspell:ignore  markdownlint allowfullscreen keyframes -->
+<!--// cspell:ignore  markdownlint allowfullscreen keyframes webstore ELEX -->
 
 # Compatibility and supported versions
 
@@ -40,13 +40,36 @@ The WooCommerce Connector does not support the synchronization of WooCommerce co
 
 The WooCommerce Connector supports WordPress 4.4 or later.
 
+## Business Central Connector plugin
+
+Some WooCommerce Connector features need the Business Central Connector plugin in your webstore. Learn more in [Install the Business Central Connector plugin](install-business-central-connector-plugin.md).
+
+The Business Central Connector plugin version 2.0.0 and later supports the following versions:
+
+| Component | Minimum version |
+|---|---|
+| WordPress | 6.7 |
+| PHP | 8.1 |
+| WooCommerce | 7.9, and 8.0 for price lists |
+
+The minimum versions in this section apply only to the features that need the plugin. All other WooCommerce Connector features require the WooCommerce and WordPress versions that are described in the preceding sections.
+
+### Plugin compatibility with WooCommerce Connector features
+
+The following table shows the WooCommerce Connector features that need a minimum version of the Business Central Connector plugin.
+
+| WooCommerce Connector feature | Minimum plugin version |
+|---|---|
+| B2B Price List Sync | 2.0.0 |
+
 ## Microsoft Dynamics NAV
 
 The WooCommerce Connector is not supported with Microsoft Dynamics NAV.
 
 ## Related information
 
-[Getting started](getting-started.md)
+[Getting started](getting-started.md)  
+[Install the Business Central Connector plugin](install-business-central-connector-plugin.md)
 
 ## Feedback
 

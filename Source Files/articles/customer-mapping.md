@@ -1,12 +1,12 @@
 ---
 title: Customer mapping
-description: Learn about customer mapping
+description: Learn how to map customers between your webstore and Business Central, and how WooCommerce generates a missing username and password.
 author: Bryon Burke
 product: WooCommerce Connector Help
 version: 1.0
 audience: external
 localization differences: No
-date: 2/1/2025
+date: 12/06/2026
 ---
 
 <!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD033 MD060 -->
@@ -16,7 +16,9 @@ date: 2/1/2025
 
 The WooCommerce Connector provides the capability to map the specific customers that you want to synchronize between your webstore and Business Central. Customer mapping ensures that customer data appears in both platforms and that unnecessary duplicates are not created.
 
-To assist with customer mapping, the WooCommerce Connector includes a suggest customer mapping feature that automatically maps customers between your webstore and Business Central based on their names. To learn more, go to [Suggest customer mapping](suggest-customer-mapping.md).
+To assist with customer mapping, the WooCommerce Connector includes a suggest customer mapping feature that automatically maps customers between your webstore and Business Central based on their names. Learn more in [Suggest customer mapping](suggest-customer-mapping.md).
+
+A customer does not need a username and a password in Business Central to be mapped. When you leave <b>Username</b> or <b>Password</b> blank, WooCommerce generates the missing value when the WooCommerce Connector creates the customer in your webstore. Learn more in [Webstore customer credentials](webstore-customer-credentials.md).
 
 ## To map customers
 
@@ -28,19 +30,18 @@ To assist with customer mapping, the WooCommerce Connector includes a suggest cu
 
    The <b>WooCommerce Connector Setup</b> page opens.
 
-1. On the action bar, choose <b>Data</b> > <b>Webstore Customer Mapping</b>.
+1. On the action bar, select <b>Data</b> > <b>Webstore Customer Mapping</b>.
 
    The <b>Webstore Customer Mapping</b> page opens.
 
 1. For each Business Central customer that you want to appear in your webstore, perform the following steps:
    <ol type="a">
-    <li>In <b>Username</b>, specify the customer's username.</li>
-    <li>In <b>Password</b>, specify the customer's password.</li>
-    <li>Select the <b>Webstore Customer</b> checkbox.<br>
+    <li><p>(Optional) In <b>Username</b>, specify the customer's username.</p></li>
+    <li><p>(Optional) In <b>Password</b>, specify the customer's password.</p></li>
+    <li><p>Select the <b>Webstore Customer</b> checkbox.</p>
       <p>During synchronization, the WooCommerce Connector creates the customers in your webstore.</p>
-      <p>If a customer in Business Central was previously mapped to a WooCommerce customer, the WooCommerce Connector synchronizes that record instead.</p>
-      <p>When a customer is created in your webstore, the customer is sent an email with an invite link.</p></li>
-    <li>To map a Business Central customer to an existing customer in your webstore, in <b>Webstore ID</b>, specify the respective Webstore ID.</li>
+      <p>If a customer in Business Central was previously mapped to a WooCommerce customer, the WooCommerce Connector synchronizes that record instead.</p></li>
+    <li><p>To map a Business Central customer to an existing customer in your webstore, in <b>Webstore ID</b>, specify the respective Webstore ID.</p></li>
    </ol>
 
 ## Demo video

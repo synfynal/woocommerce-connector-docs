@@ -6,10 +6,10 @@ product: WooCommerce Connector Help
 version: 1.0
 audience: external
 localization differences: No
-date: 4/12/2026
+date: 12/06/2026
 ---
 
-<!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD033 MD060 -->
+<!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD032 MD033 MD060 -->
 <!--// cspell:ignore  markdownlint allowfullscreen keyframes woocommerce Webstore ELEX autoplay -->
 
 # Customer specific pricing
@@ -17,7 +17,9 @@ date: 4/12/2026
 The WooCommerce Connector provides the capability to synchronize item prices between Business Central and your webstore by using the <b>ELEX WooCommerce Role Based Pricing</b> plugin.
 
 > [!NOTE]
-> <b>Note</b>:<br>The customer specific pricing feature is only available as a separately purchased module. To learn more, go to [Additional paid features](additional-paid-features.md).
+> <b>Note</b>:<br>
+> - The customer specific pricing feature is only available as a separately purchased module. To learn more, go to [Additional paid features](additional-paid-features.md).
+> - The WooCommerce Connector also provides the B2B Price List Sync module, which synchronizes Business Central sales price lists and customer groups by using the Business Central Connector plugin. Customer specific pricing and B2B Price List Sync are two separate paid options. Learn more in [B2B price list sync](b2b-price-list-sync.md).
 
 The synchronization supports price and discount groups, as well as specific customer eligibility, enabling consistent pricing strategies across platforms.
 
@@ -46,7 +48,7 @@ To use this feature, enable the feature on the <b>WooCommerce Connector Feature 
 
    <i>Would you like to temporarily enable this feature in this Sandbox environment for free?</i>
 
-1. Choose <b>Yes</b>.
+1. Select <b>Yes</b>.
 
    The feature is enabled.
 
@@ -71,13 +73,11 @@ Learn more in:
 
 ### Install the required plugins
 
-Install and configure the required plugins in your WooCommerce environment.
+Install and configure the following plugins in your WordPress webstore. Customer specific pricing requires both plugins:
 
-Learn more in:
+- The <b>ELEX WooCommerce Role Based Pricing</b> plugin. Learn more in <a href="https://nl.wordpress.org/plugins/elex-woocommerce-role-based-pricing-plugin-basic/#description" target="_blank">ELEX WooCommerce Role Based Pricing plugin documentation</a>.
 
-- <a href="https://nl.wordpress.org/plugins/elex-woocommerce-role-based-pricing-plugin-basic/#description" target="_blank">ELEX WooCommerce Role Based Pricing plugin documentation</a>
-
-- [Webstore plugin](webstore-plugin.md)
+- The Business Central Connector plugin. Learn more in [Install the Business Central Connector plugin](install-business-central-connector-plugin.md).
 
 ### Map pricing groups to webstore roles
 
@@ -97,7 +97,7 @@ Map Business Central pricing groups to WooCommerce roles.
 
    The <b>Customer Specific Pricing</b> page opens.
 
-1. On the action bar, choose <b>New</b>.
+1. On the action bar, select <b>New</b>.
      
    A new row appears.
 
@@ -133,7 +133,7 @@ Only customers that are included in the role-based pricing customer list receive
 
    The <b>Role Pricing Customers</b> page opens.
 
-1. On the action bar, choose <b>New</b>.
+1. On the action bar, select <b>New</b>.
 
    A new row appears.
 
@@ -158,7 +158,9 @@ The WooCommerce Connector behaves as follows:
 - Manual entries are validated when you leave the field.
 - If the webstore is not configured or unavailable, validation is skipped.
 
-#### Plugin availability check
+When the lookup does not display roles, ensure that the plugin is active and responding, that the roles exist in WooCommerce, and that the connection between Business Central and the webstore works. When the validation reports an invalid role, ensure that the role that you entered matches an existing role in WooCommerce, or select the role by using the lookup.
+
+#### Plugin availability verification
 
 When opening the <b>Role Pricing Customers</b> page, the WooCommerce Connector verifies that the required plugin is installed in the webstore.
 
@@ -166,7 +168,9 @@ If the plugin is not available, a prompt provides access to the download page.
 
 The page cannot be used until the plugin is installed and accessible.
 
-If the <b>Webstore URL</b> is not configured, the check is skipped.
+If the plugin is installed, but the prompt still appears, ensure that the plugin is active in WordPress and that <b>Webstore URL</b> is correct in Business Central. Learn more in [Webstore URL](webstore-url.md).
+
+If the <b>Webstore URL</b> is not configured, the verification is skipped.
 
 ### Synchronize items and customers
 
@@ -186,6 +190,8 @@ This behavior ensures that role-based pricing applies only to the intended custo
 ## Related information
 
 [Additional paid features](additional-paid-features.md)  
+[B2B price list sync](b2b-price-list-sync.md)  
+[Install the Business Central Connector plugin](install-business-central-connector-plugin.md)  
 [Synchronize items](synchronize-items.md)  
 [Synchronize customers](synchronize-customers.md)  
 

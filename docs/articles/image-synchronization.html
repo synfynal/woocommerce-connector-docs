@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <!--[if IE]><![endif]-->
 <html>
 
@@ -8,14 +8,14 @@
       <title>Synchronize images | WooCommerce Connector Help </title>
       <meta name="viewport" content="width=device-width">
       <meta name="title" content="Synchronize images | WooCommerce Connector Help ">
-      <meta name="description" content="Learn about item and product images.">
+      <meta name="description" content="Learn about item and product images, including item gallery images, and how the WooCommerce Connector synchronizes them.">
       <meta name="generator" content="docfx ">
       <link rel="shortcut icon" href="../articles/media/favicon.ico">
       <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
       <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
       <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
       <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
       <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/night-owl.min.css">
@@ -85,7 +85,7 @@
                   <div class="sr-items">
                     <p><i class="bi bi-hourglass-split index-loading"></i></p>
                   </div>
-                  <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+                  <ul id="pagination" data-first=First data-prev=Previous data-next=Next data-last=Last></ul>
                 </div>
  
 
@@ -103,9 +103,9 @@
                     <article class="content wrap" id="_content" data-uid="">
 <h1 id="synchronize-images">Synchronize images</h1>
 <!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD033 MD060 -->
-<!--// cspell:ignore  markdownlint allowfullscreen keyframes webstore autoplay -->
+<!--// cspell:ignore  markdownlint allowfullscreen keyframes webstore autoplay webstores -->
 
-<p>The WooCommerce Connector includes an image synchronization feature that provides the capability to seamlessly synchronize product images between Business Central and WooCommerce in both directions for items and item variants. The feature uploads images from Business Central to WooCommerce product galleries and downloads images from WooCommerce into item and variant records in Business Central. Synchronization can run manually or automatically, handles image metadata, avoids duplicates, and logs all actions for traceability. This functionality ensures consistent and up-to-date product visuals across both platforms.</p>
+<p>The WooCommerce Connector includes an image synchronization feature that provides the capability to seamlessly synchronize product images between Business Central and WooCommerce in both directions for items and item variants. The feature uploads images from Business Central to WooCommerce products, including product gallery images, and downloads images from WooCommerce into item and variant records in Business Central. Synchronization can run manually or automatically, handles image metadata, avoids duplicates, and logs all actions for traceability. This functionality ensures consistent and up-to-date product visuals across both platforms.</p>
 <div class="NOTE">
 <h5>Note</h5>
 <p><b>Note</b>:<br>The image synchronization feature is only available as a separately purchased module. To learn more, go to <a href="additional-paid-features.html">Additional paid features</a>.</p>
@@ -115,6 +115,10 @@
 <li><p>Supports both push operations from Business Central to WooCommerce and pull operations from WooCommerce to Business Central for image data.</p>
 </li>
 <li><p>Maintains consistent and current images for items and item variants.</p>
+</li>
+<li><p>Synchronizes the product image and the product gallery images of items. Item variants synchronize a single picture.</p>
+</li>
+<li><p>Protects the gallery images that you add directly in WooCommerce.</p>
 </li>
 <li><p>Eliminates manual image handling to reduce errors and save time, especially when managing large product catalogs.</p>
 </li>
@@ -126,10 +130,26 @@
 <h2 id="perform-an-image-synchronization">Perform an image synchronization</h2>
 <p>Before performing an image synchronization, you must complete some configuration. To learn more about item image configuration, go to <a href="item-images.html">Item images</a>.</p>
 <p>Image synchronization occurs when you synchronize items. To learn more about synchronizing items, go to <a href="synchronize-items.html">Synchronize items</a>.</p>
+<h2 id="gallery-image-synchronization">Gallery image synchronization</h2>
+<p>The options in <b>Push Image to Webstore</b> and <b>Pull Image from Webstore</b> determine which images the WooCommerce Connector synchronizes. When you select <i>Product Image and Gallery</i>, the WooCommerce Connector synchronizes the gallery images of an item in addition to the item picture. You set the options for each webstore.</p>
+<p>You manage the gallery images of an item on the <b>Item Gallery Images</b> page. Each line on the page is one gallery image. The WooCommerce Connector sends the gallery images to WooCommerce after the item picture, in line order.</p>
+<h3 id="protection-of-woocommerce-galleries">Protection of WooCommerce galleries</h3>
+<p>While the image synchronization feature is turned on, the WooCommerce Connector records the WooCommerce IDs of the gallery images of each product. The WooCommerce Connector records the IDs regardless of the options that are selected in <b>Push Image to Webstore</b> and <b>Pull Image from Webstore</b>.</p>
+<p>Because of this protection, a push does not delete the gallery images that you add directly in WooCommerce. These images appear on the <b>Item Gallery Images</b> page with the <i>In webstore only</i> value in the <b>Picture</b> column. The WooCommerce Connector does not copy the picture of an image with this value to Business Central.</p>
+<h3 id="existing-webstores">Existing webstores</h3>
+<p>After you turn on the image synchronization feature, the WooCommerce Connector performs a one-time pass for each webstore in the background. The WooCommerce Connector records the gallery image IDs of every item that is already synchronized to the webstore. The WooCommerce Connector also imports the pictures that are missing in Business Central, according to the option that is selected in <b>Pull Image from Webstore</b>. The pass runs one time for each webstore.</p>
+<h3 id="multiple-webstores">Multiple webstores</h3>
+<p>Each item has one gallery that all webstores share. When you remove an image from one webstore, the image stays in Business Central while another webstore still uses the image.</p>
+<h3 id="limitations">Limitations</h3>
+<ul>
+<li>Item variants synchronize a single picture. Item variants do not have galleries.</li>
+<li>The WooCommerce Connector does not automatically convert the existing pictures in Business Central to gallery images. You fill a gallery by adding images, or by pulling the images from your webstore.</li>
+</ul>
 <h2 id="demo-video">Demo video</h2>
-<iframe width="350" height="197" loading="lazy" src="media/videos/image-synchronization/image-synchronization.html" title="Image synchronization" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" style="border:1px solid; border-color:#0a0a0a;box-shadow:5px 5px 5px -5px #0a0a0a;border-radius:7px;margin-block-start:1em"></iframe>
+<iframe width="350" height="197" loading="lazy" src="media/videos/image-synchronization/image-synchronization.html" title="Image synchronization" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="border:1px solid; border-color:#0a0a0a;box-shadow:5px 5px 5px -5px #0a0a0a;border-radius:7px;margin-block-start:1em"></iframe>
 <h2 id="related-information">Related information</h2>
-<p><a href="items.html">Items</a></p>
+<p><a href="item-images.html">Item images</a><br>
+<a href="items.html">Items</a></p>
 <h2 id="feedback">Feedback</h2>
 <p>To send feedback about this page, select the following link:</p>
 <p><a href="mailto:srdjan@synfynal.com?subject=Documentation%20Feedback%20Product%20Docs:%20image-synchronization">srdjan@synfynal.com</a></p>

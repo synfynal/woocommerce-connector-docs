@@ -6,7 +6,7 @@ product: WooCommerce Connector Help
 version: 1.0
 audience: external
 localization differences: No
-date: 6/14/2026
+date: 12/06/2026
 ---
 
 <!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD033 MD060 -->
@@ -41,6 +41,7 @@ To learn more about order configuration in the WooCommerce Connector, select the
 | Learn about the webstore status filter. | [Webstore status filter](webstore-status-filter.md) |
 | Learn about customer note synchronization. | [Customer note sync](customer-note-sync.md) |
 | Learn how to map Business Central payment methods to WooCommerce payment methods. | [Webstore payment methods](webstore-payment-methods.md) |
+| Learn how to set the dimensions of a webstore and how the dimensions apply to orders, return orders, and purchase documents. | [Webstore dimensions](webstore-dimensions.md) |
 | Learn how to map Business Central shipment methods to WooCommerce shipping methods. | [Webstore shipment methods](webstore-shipment-methods.md) |
 | Learn about the total shipping amount line on orders. | [Total shipping amount line](total-shipping-amount-line.md) |
 | Learn about the total tax amount line on orders. | [Total tax amount line](total-tax-amount-line.md) |

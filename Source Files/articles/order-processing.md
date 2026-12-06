@@ -6,7 +6,7 @@ product: WooCommerce Connector Help
 version: 1.0
 audience: external
 localization differences: No
-date: 12/21/2024
+date: 12/06/2026
 ---
 
 <!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD033 MD060 -->
@@ -56,7 +56,7 @@ When you specify <i>Schedule Post</i> in the <b>Order Processing</b> field on th
 
    The <b>WooCommerce Connector Setup</b> page opens.
 
-1. On the action bar, choose <b>Synchronization</b> > <b>Job Queue Entry</b>.
+1. On the action bar, select <b>Synchronization</b> > <b>Job Queue Entry</b>.
 
 ## Related information
 

@@ -6,7 +6,7 @@ product: WooCommerce Connector Help
 version: BC 1.0
 audience: external
 localization differences: No
-date: 3/30/2025
+date: 12/06/2026
 ---
 
 <!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD033 MD060 -->
@@ -26,6 +26,7 @@ To learn more about how to get started with the WooCommerce Connector, select th
 | Learn about the WooCommerce Connector in a sandbox environment. | [Sandbox environment](sandbox-environment.md) |
 | Learn how to install the WooCommerce Connector from Microsoft AppSource. | [Install the WooCommerce Connector from Microsoft AppSource](install-woocommerce-connector-from-microsoft-appsource.md) |
 | Learn how to set up the WooCommerce Connector. | [Set up the WooCommerce Connector](set-up-woocommerce-connector.md) |
+| Learn how to install the Business Central Connector plugin in your webstore. | [Install the Business Central Connector plugin](install-business-central-connector-plugin.md) |
 | Learn about the WooCommerce Connector in a production environment. | [Production environment](production-environment.md) |
 | Learn about WooCommerce Connector pricing. | [Pricing](pricing.md) |
 | Learn about WooCommerce Connector subscription and billing. | [Subscription and billing](subscription-billing.md) |

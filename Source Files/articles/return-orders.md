@@ -6,7 +6,7 @@ product: WooCommerce Connector Help
 version: 1.0
 audience: external
 localization differences: No
-date: 3/21/2026
+date: 12/06/2026
 ---
 
 <!-- markdownlint-disable MD006 MD007 MD009 MD024 MD025 MD033 MD060 -->
@@ -23,6 +23,7 @@ To learn more about return order configuration in the WooCommerce Connector, sel
 | Learn about configuring the general ledger account to use for refund lines where the item was not physically returned. | [Non-physical return account](non-physical-return-account.md)  |
 | Learn how to configure the pull of return order data from your webstore to Business Central. | [Pull return order data from the webstore](pull-webstore-return-orders.md) |
 | Learn about the pull synchronization start date for return orders. | [Pull synchronization start date for return orders](pull-synchronization-start-date-for-return-orders.md) |
+| Learn how webstore dimensions apply to return orders. | [Webstore dimensions](webstore-dimensions.md) |
 
 ## Demo video
 
