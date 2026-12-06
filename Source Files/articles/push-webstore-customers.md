@@ -16,7 +16,7 @@ date: 12/06/2026
 
 You can configure the WooCommerce Connector to control how customer data is pushed from Business Central to your webstore during a customer synchronization.
 
-WooCommerce generates any missing username and password for a customer when the WooCommerce Connector creates the customer in your webstore. Learn more in [Webstore customer credentials](webstore-customer-credentials.md) and [Require customer credentials](require-customer-credentials.md).
+When <b>Require Customer Credentials</b> is turned off, which is the default, WooCommerce generates any missing username and password for a customer when the WooCommerce Connector creates the customer in your webstore. Learn more in [Webstore customer credentials](webstore-customer-credentials.md) and [Require customer credentials](require-customer-credentials.md).
 
 ## To configure how customer data is pushed from Business Central to your webstore during a customer synchronization
 

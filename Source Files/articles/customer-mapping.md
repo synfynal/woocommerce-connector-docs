@@ -18,7 +18,7 @@ The WooCommerce Connector provides the capability to map the specific customers 
 
 To assist with customer mapping, the WooCommerce Connector includes a suggest customer mapping feature that automatically maps customers between your webstore and Business Central based on their names. Learn more in [Suggest customer mapping](suggest-customer-mapping.md).
 
-A customer does not need a username and a password in Business Central to be mapped. When you leave <b>Username</b> or <b>Password</b> blank, WooCommerce generates the missing value when the WooCommerce Connector creates the customer in your webstore. Learn more in [Webstore customer credentials](webstore-customer-credentials.md).
+By default, a customer does not need a username and a password in Business Central to be mapped. When <b>Require Customer Credentials</b> is turned off and you leave <b>Username</b> or <b>Password</b> blank, WooCommerce generates the missing value when the WooCommerce Connector creates the customer in your webstore. Learn more in [Webstore customer credentials](webstore-customer-credentials.md) and [Require customer credentials](require-customer-credentials.md).
 
 ## To map customers
 
@@ -36,8 +36,8 @@ A customer does not need a username and a password in Business Central to be map
 
 1. For each Business Central customer that you want to appear in your webstore, perform the following steps:
    <ol type="a">
-    <li><p>(Optional) In <b>Username</b>, specify the customer's username.</p></li>
-    <li><p>(Optional) In <b>Password</b>, specify the customer's password.</p></li>
+    <li><p>In <b>Username</b>, specify the customer's username. This field is required only when <b>Require Customer Credentials</b> is turned on.</p></li>
+    <li><p>In <b>Password</b>, specify the customer's password. This field is required only when <b>Require Customer Credentials</b> is turned on.</p></li>
     <li><p>Select the <b>Webstore Customer</b> checkbox.</p>
       <p>During synchronization, the WooCommerce Connector creates the customers in your webstore.</p>
       <p>If a customer in Business Central was previously mapped to a WooCommerce customer, the WooCommerce Connector synchronizes that record instead.</p></li>

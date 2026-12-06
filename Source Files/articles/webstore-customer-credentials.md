@@ -14,7 +14,9 @@ date: 12/06/2026
 
 # Webstore customer credentials
 
-A customer does not need a username and a password in Business Central to be a webstore customer. When you leave <b>Username</b> or <b>Password</b> blank on the <b>Webstore Customer Mapping</b> page, WooCommerce generates the missing value when the WooCommerce Connector creates the customer in your webstore.
+By default, a customer does not need a username and a password in Business Central to be a webstore customer. When you leave <b>Username</b> or <b>Password</b> blank on the <b>Webstore Customer Mapping</b> page, WooCommerce generates the missing value when the WooCommerce Connector creates the customer in your webstore.
+
+This behavior applies when <b>Require Customer Credentials</b> is turned off, which is the default. When <b>Require Customer Credentials</b> is turned on, a customer needs both a username and a password before you can select the customer as a webstore customer. Learn more in [Require customer credentials](require-customer-credentials.md).
 
 Each customer needs an email address that no other webstore customer uses.
 
