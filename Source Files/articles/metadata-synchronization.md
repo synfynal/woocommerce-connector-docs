@@ -84,7 +84,21 @@ The field has the following options:
 - <i>Mapped Only</i>: The WooCommerce Connector sends the values of the fields that are set up on the <b>Metadata Mapping Setup</b> page.
 - <i>Mapped and Stored Metadata</i>: The WooCommerce Connector sends the values of the mapped fields and also sends the webstore metadata that is stored on the record and that has the <b>Use In Webstore</b> checkbox selected.
 
-Business Central stores the metadata of a record on the <b>Webstore Metadata</b> page. To open the page from an item, a customer, a coupon, an item category, or a sales order, select <b>Related</b> > <b>Webstore</b> > <b>Webstore Metadata</b>. The <b>Use In Webstore</b> checkbox matters only when <b>Metadata</b> under <b>Push Data to Webstore</b> is set to <i>Mapped and Stored Metadata</i>.
+Business Central stores the metadata of a record on the <b>Webstore Metadata</b> page. 
+
+The following paths open the page for a record:
+
+- Item: On the <b>Item Card</b> page, select <b>Related</b> > <b>Webstore</b> > <b>Webstore Metadata</b>.
+- Customer: On the <b>Customer Card</b> page, select <b>Related</b> > <b>Webstore</b> > <b>Webstore Metadata</b>.
+- Coupon: On the <b>Coupon Card</b> page, select <b>Related</b> > <b>Webstore</b> > <b>Webstore Metadata</b>.
+- Item variant: On the <b>Item Card</b> page, select <b>Related</b> > <b>Item</b> > <b>Variants</b>. On the <b>Item Variants</b> page, select the variant, and then select <b>Related</b> > <b>Variant</b> > <b>Webstore Metadata</b>.
+- Item category: On the <b>Item Category Card</b> page, select <b>Actions</b> > <b>Webstore</b> > <b>Webstore Metadata</b>. To open the <b>Item Category Card</b> page, select the item category on the <b>Item Categories</b> page, and then select <b>Edit</b> or <b>View</b> on the row menu.
+- Item attribute: On the <b>Item Attribute</b> page, select <b>Actions</b> > <b>Webstore</b> > <b>Webstore Metadata</b>. To open the <b>Item Attribute</b> page, select the item attribute on the <b>Item Attributes</b> page, and then select <b>Edit</b> or <b>View</b> on the row menu.
+- Item attribute value: On the <b>Item Attribute Values</b> page, select the value, and then select <b>Actions</b> > <b>Webstore</b> > <b>Webstore Metadata</b>.
+- Sales order: On the <b>Sales Order</b> page, select <b>Related</b> > <b>Order</b> > <b>Webstore Metadata</b>.
+- Sales order line: On the <b>Sales Order</b> page, select the line. In the <b>Lines</b> section, select <b>Line</b> > <b>Related Information</b> > <b>Webstore Metadata</b>.
+
+The <b>Use In Webstore</b> checkbox matters only when <b>Metadata</b> under <b>Push Data to Webstore</b> is set to <i>Mapped and Stored Metadata</i>. When a mapped field and a stored entry have the same metadata key, the value of the mapped field overrides the stored value.
 
 With <i>Mapped Only</i>, a mapped value updates the existing custom field in WooCommerce instead of adding a second custom field. The WooCommerce Connector does not send a long value that was shortened when the value came into Business Central, so WooCommerce keeps the full text.
 
