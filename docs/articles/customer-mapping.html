@@ -107,7 +107,7 @@
 
 <p>The WooCommerce Connector provides the capability to map the specific customers that you want to synchronize between your webstore and Business Central. Customer mapping ensures that customer data appears in both platforms and that unnecessary duplicates are not created.</p>
 <p>To assist with customer mapping, the WooCommerce Connector includes a suggest customer mapping feature that automatically maps customers between your webstore and Business Central based on their names. Learn more in <a href="suggest-customer-mapping.html">Suggest customer mapping</a>.</p>
-<p>A customer does not need a username and a password in Business Central to be mapped. When you leave <b>Username</b> or <b>Password</b> blank, WooCommerce generates the missing value when the WooCommerce Connector creates the customer in your webstore. Learn more in <a href="webstore-customer-credentials.html">Webstore customer credentials</a>.</p>
+<p>By default, a customer does not need a username and a password in Business Central to be mapped. When <b>Require Customer Credentials</b> is turned off and you leave <b>Username</b> or <b>Password</b> blank, WooCommerce generates the missing value when the WooCommerce Connector creates the customer in your webstore. Learn more in <a href="webstore-customer-credentials.html">Webstore customer credentials</a> and <a href="require-customer-credentials.html">Require customer credentials</a>.</p>
 <h2 id="to-map-customers">To map customers</h2>
 <ol>
 <li><p>Select <b>Search</b> (<kbd>Alt</kbd>+<kbd>Q</kbd>) <img src="media/ui-search/search_small.png" alt="Tell me what you want to do">, enter <i>woocommerce connector setup</i>, and then select the related link.</p>
@@ -121,8 +121,8 @@
 </li>
 <li><p>For each Business Central customer that you want to appear in your webstore, perform the following steps:</p>
 <ol type="a">
- <li><p>(Optional) In <b>Username</b>, specify the customer's username.</p></li>
- <li><p>(Optional) In <b>Password</b>, specify the customer's password.</p></li>
+ <li><p>In <b>Username</b>, specify the customer's username. This field is required only when <b>Require Customer Credentials</b> is turned on.</p></li>
+ <li><p>In <b>Password</b>, specify the customer's password. This field is required only when <b>Require Customer Credentials</b> is turned on.</p></li>
  <li><p>Select the <b>Webstore Customer</b> checkbox.</p>
    <p>During synchronization, the WooCommerce Connector creates the customers in your webstore.</p>
    <p>If a customer in Business Central was previously mapped to a WooCommerce customer, the WooCommerce Connector synchronizes that record instead.</p></li>
