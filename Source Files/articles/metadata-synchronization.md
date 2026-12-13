@@ -72,7 +72,7 @@ To use the metadata synchronization feature, you must enable the feature on the 
 
 Each webstore has its own <b>Metadata</b> field under <b>Push Data to Webstore</b> and its own <b>Metadata</b> field under <b>Pull Data from Webstore</b> on the <b>Synchronization</b> FastTab of the <b>WooCommerce Connector Setup</b> page. These fields appear only when the <i>Metadata Synchronization</i> feature has a <b>Status</b> of <i>Enabled</i> on the <b>WooCommerce Connector Feature Management</b> page.
 
-A new webstore starts with both <b>Metadata</b> fields set to <i>Mapped Only</i>. A webstore that existed when the WooCommerce Connector was updated to include these fields starts with <b>Metadata</b> under <b>Push Data to Webstore</b> set to <i>Mapped and Stored Metadata</i> and <b>Metadata</b> under <b>Pull Data from Webstore</b> set to <i>Mapped Only</i>.
+A new webstore starts with both <b>Metadata</b> fields set to <i>Mapped Only</i>.
 
 ### Push metadata to the webstore
 
